@@ -1,0 +1,21 @@
+{
+ "n_done": 11,
+ "n_expected": 11,
+ "gates": {
+  "PBE_part_reproduces_earlier_runs": true,
+  "QE_D3_agrees_with_torch_dftd": true
+ },
+ "tolerances_meV": {
+  "repro": 1.0,
+  "d3": 10.0
+ },
+ "readings": {
+  "mp0_top": "physisorbed favoured",
+  "mp0_bridge": "bonded favoured",
+  "mp0_hcp": "bonded favoured",
+  "mpa0_top": "not resolved",
+  "mpa0_bridge": "bonded favoured",
+  "mpa0_hcp": "bonded favoured"
+ },
+ "margin_eV": 0.05
+}

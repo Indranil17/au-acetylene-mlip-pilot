@@ -1,0 +1,7 @@
+job,calc_dir,model,site,label,E_ads_model_eV,model_converged,site_kept,n_au_contact,min_C_Au_A,CC_A
+b3,mp0_top,mp0_medium,top,Au111_top_para,-0.5373,True,True,1,2.2740,1.2680
+b3,mp0_bridge,mp0_medium,bridge,Au111_bridge_para,-1.3746,True,True,2,2.1060,1.3120
+b3,mp0_hcp,mp0_medium,hcp,Au111_hcp_para,-1.4276,True,True,3,2.1180,1.3640
+b4,mpa0_top,mpa0_medium,top,Au111_top_para,-0.9161,True,True,1,2.4480,1.2310
+b4,mpa0_bridge,mpa0_medium,bridge,Au111_bridge_para,-1.4765,True,True,2,2.1430,1.3110
+b4,mpa0_hcp,mpa0_medium,hcp,Au111_hcp_para,-1.4757,True,False,2,2.1390,1.3110

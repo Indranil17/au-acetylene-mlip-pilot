@@ -1,0 +1,10 @@
+job,calc_dir,kind,natoms,structure,mesh,kmesh,source,relax_job
+b31,c211_clean_k7x6,scf_k,36,c211_clean,k7x6,7x6x1,"final geometry of b22; PBE, no D3",b22
+b31,c211_clean_k10x8,scf_k,36,c211_clean,k10x8,10x8x1,"final geometry of b22; PBE, no D3",b22
+b32,c211_clean_k13x11,scf_k,36,c211_clean,k13x11,13x11x1,"final geometry of b22; PBE, no D3",b22
+b33,s211_2_k7x6,scf_k,40,s211_2,k7x6,7x6x1,"final geometry of b24; PBE, no D3",b24
+b33,s211_2_k10x8,scf_k,40,s211_2,k10x8,10x8x1,"final geometry of b24; PBE, no D3",b24
+b34,s211_2_k13x11,scf_k,40,s211_2,k13x11,13x11x1,"final geometry of b24; PBE, no D3",b24
+b35,s211_6_k7x6,scf_k,40,s211_6,k7x6,7x6x1,"final geometry of b26; PBE, no D3",b26
+b35,s211_6_k10x8,scf_k,40,s211_6,k10x8,10x8x1,"final geometry of b26; PBE, no D3",b26
+b36,s211_6_k13x11,scf_k,40,s211_6,k13x11,13x11x1,"final geometry of b26; PBE, no D3",b26

@@ -1,0 +1,5 @@
+calc,job,energies,finished,bfgs_converged,G1_first_minus_single_point_meV,fmax_meV_per_A,fixed_moved_A,G1_pass,G2_converged,E_ads_PBE_single_point_eV,E_ads_PBE_last_eV,gain_eV,gain_vs_conjecture,closest_C_Au_before_A,closest_C_Au_after_A,type_before,type_after,adsorbate_rms_A,R3,E_ads_MH1_own_eV,R1_error_eV,R1_reading,dD3_eV,E_ads_PBE_D3_not_relaxed_eV
+s211_1,b23,17,True,True,-0.0,25.6,3.187358708078847e-07,True,True,-0.5523,-0.57,-0.0177,"outside the band, inside the margin",2.074,2.072,bonded,bonded,0.068,the same minimum,-0.5201,0.0499,agrees,-0.3364,-0.9064
+s211_2,b24,13,True,True,0.0,22.6,3.187358708078847e-07,True,True,-0.4481,-0.4578,-0.0097,analogy does not hold,2.066,2.071,bonded,bonded,0.041,the same minimum,-0.4742,-0.0164,agrees,-0.3574,-0.8152
+s211_5,b25,18,True,True,0.0,21.3,3.187358708078847e-07,True,True,-0.1911,-0.2001,-0.0091,analogy does not hold,2.36,2.384,bonded,bonded,0.034,the same minimum,-0.1659,0.0342,agrees,-0.3246,-0.5247
+s211_6,b26,15,True,True,0.0,21.4,3.187358708078847e-07,True,True,0.03,0.006,-0.024,"outside the band, inside the margin",2.265,2.315,bonded,bonded,0.075,the same minimum,0.0568,0.0508,agrees,-0.3941,-0.3881

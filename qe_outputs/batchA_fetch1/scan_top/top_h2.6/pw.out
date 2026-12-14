@@ -1,0 +1,230 @@
+
+     Program PWSCF v.7.5 starts on  1Dec2026 at 14:22:53 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on      16 processor cores
+     Number of MPI processes:                16
+     Threads/MPI process:                     1
+
+     MPI processes distributed on     1 nodes
+     236240 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from pw.in
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     Presently no symmetry can be used with electric field
+
+     file Au.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  6S 5D renormalized
+     file C.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  2S 2P renormalized
+     file H.pbe-kjpaw_psl.1.0.0.UPF: wavefunction(s)  1S renormalized
+
+     K-points division:     npool     =       4
+     R & G space division:  proc/nbgrp/npool/nimage =       4
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     one sub-group per band group will be used
+     ELPA distributed-memory algorithm (size of sub-group:  2*  2 procs)
+
+
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min        1917     957    259               356635   126121   17947
+     Max        1921     958    260               356637   126130   17960
+     Sum        7675    3829   1039              1426545   504497   71821
+
+     Using Slab Decomposition
+
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =      16.6763  a.u.
+     unit-cell volume          =   10561.2223 (a.u.)^3
+     number of atoms/cell      =           40
+     number of atomic types    =            3
+     number of electrons       =       406.00
+     number of Kohn-Sham states=          244
+     kinetic-energy cutoff     =      50.0000  Ry
+     charge density cutoff     =     400.0000  Ry
+     scf convergence threshold =      1.0E-08
+     mixing beta               =       0.3000
+     number of iterations used =            8  local-TF  mixing
+     Exchange-correlation= SLA  PW   PBX  PBC
+                           (   1   4   3   4   0   0   0)
+
+     celldm(1)=  16.676252  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   1.000000   0.000000   0.000000 )  
+               a(2) = (   0.500000   0.866025   0.000000 )  
+               a(3) = (   0.000000   0.000000   2.629591 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.000000 -0.577350  0.000000 )  
+               b(2) = (  0.000000  1.154701  0.000000 )  
+               b(3) = (  0.000000  0.000000  0.380287 )  
+
+
+     PseudoPot. # 1 for Au read from file:
+     ../pseudo/Au.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 4db85c736373c707a97ce4c36c2a9d23
+     Pseudo is Projector augmented-wave + core cor, Zval = 11.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1279 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for C  read from file:
+     ../pseudo/C.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 5f16ad9a65e90284d1d834d4ab3b0f7d
+     Pseudo is Projector augmented-wave + core cor, Zval =  4.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1073 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for H  read from file:
+     ../pseudo/H.pbe-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: d81a744832360e4a8af0b0b5b123bc2a
+     Pseudo is Projector augmented-wave, Zval =  1.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3MaX
+     Shape of augmentation charge: PSQ
+     Using radial grid of  929 points,  2 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+     Au               11.00   196.96657     Au( 1.00)
+     C                 4.00    12.01100     C ( 1.00)
+     H                 1.00     1.00800     H ( 1.00)
+
+     No symmetry found
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        Au     tau(   1) = (   0.0000000   0.0000000   0.2266368  )
+         2        Au     tau(   2) = (   0.3333333   0.0000000   0.2266368  )
+         3        Au     tau(   3) = (   0.6666667   0.0000000   0.2266368  )
+         4        Au     tau(   4) = (   0.1666667   0.2886751   0.2266368  )
+         5        Au     tau(   5) = (   0.5000000   0.2886751   0.2266368  )
+         6        Au     tau(   6) = (   0.8333333   0.2886751   0.2266368  )
+         7        Au     tau(   7) = (   0.3333333   0.5773503   0.2266368  )
+         8        Au     tau(   8) = (   0.6666667   0.5773503   0.2266368  )
+         9        Au     tau(   9) = (   1.0000000   0.5773503   0.2266368  )
+        10        Au     tau(  10) = (   0.1666667   0.0962250   0.4988023  )
+        11        Au     tau(  11) = (   0.5000000   0.0962250   0.4988023  )
+        12        Au     tau(  12) = (   0.8333333   0.0962250   0.4988023  )
+        13        Au     tau(  13) = (   0.3333333   0.3849002   0.4988023  )
+        14        Au     tau(  14) = (   0.6666667   0.3849002   0.4988023  )
+        15        Au     tau(  15) = (   1.0000000   0.3849002   0.4988023  )
+        16        Au     tau(  16) = (   0.5000000   0.6735753   0.4988023  )
+        17        Au     tau(  17) = (   0.8333333   0.6735753   0.4988023  )
+        18        Au     tau(  18) = (   1.1666667   0.6735753   0.4988023  )
+        19        Au     tau(  19) = (   0.0000000   0.1924501   0.7709678  )
+        20        Au     tau(  20) = (   0.3333333   0.1924501   0.7709678  )
+        21        Au     tau(  21) = (   0.6666667   0.1924501   0.7709678  )
+        22        Au     tau(  22) = (   0.1666667   0.4811252   0.7709678  )
+        23        Au     tau(  23) = (   0.5000000   0.4811252   0.7709678  )
+        24        Au     tau(  24) = (   0.8333333   0.4811252   0.7709678  )
+        25        Au     tau(  25) = (   0.3333333   0.7698004   0.7709678  )
+        26        Au     tau(  26) = (   0.6666667   0.7698004   0.7709678  )
+        27        Au     tau(  27) = (   1.0000000   0.7698004   0.7709678  )
+        28        Au     tau(  28) = (   0.0000000   0.0000000   1.0431334  )
+        29        Au     tau(  29) = (   0.3333333   0.0000000   1.0431334  )
+        30        Au     tau(  30) = (   0.6666667   0.0000000   1.0431334  )
+        31        Au     tau(  31) = (   0.1666667   0.2886751   1.0431334  )
+        32        Au     tau(  32) = (   0.5000000   0.2886751   1.0431334  )
+        33        Au     tau(  33) = (   0.8333333   0.2886751   1.0431334  )
+        34        Au     tau(  34) = (   0.3333333   0.5773503   1.0431334  )
+        35        Au     tau(  35) = (   0.6666667   0.5773503   1.0431334  )
+        36        Au     tau(  36) = (   1.0000000   0.5773503   1.0431334  )
+        37        C      tau(  37) = (  -0.0689066   0.0000000   1.3377612  )
+        38        C      tau(  38) = (   0.0689066   0.0000000   1.3377612  )
+        39        H      tau(  39) = (   0.1896939   0.0000000   1.3377612  )
+        40        H      tau(  40) = (  -0.1896939   0.0000000   1.3377612  )
+
+     number of k points=    20  Marzari-Vanderbilt smearing, width (Ry)=  0.0100
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0555556
+        k(    2) = (   0.0000000   0.1924501   0.0000000), wk =   0.1111111
+        k(    3) = (   0.0000000   0.3849002   0.0000000), wk =   0.1111111
+        k(    4) = (   0.0000000  -0.5773503   0.0000000), wk =   0.0555556
+        k(    5) = (   0.1666667  -0.0962250   0.0000000), wk =   0.1111111
+        k(    6) = (   0.1666667   0.0962250   0.0000000), wk =   0.1111111
+        k(    7) = (   0.1666667   0.2886751   0.0000000), wk =   0.1111111
+        k(    8) = (   0.1666667  -0.6735753   0.0000000), wk =   0.1111111
+        k(    9) = (   0.1666667  -0.4811252   0.0000000), wk =   0.1111111
+        k(   10) = (   0.1666667  -0.2886751   0.0000000), wk =   0.1111111
+        k(   11) = (   0.3333333  -0.1924501   0.0000000), wk =   0.1111111
+        k(   12) = (   0.3333333  -0.0000000   0.0000000), wk =   0.1111111
+        k(   13) = (   0.3333333   0.1924501   0.0000000), wk =   0.1111111
+        k(   14) = (   0.3333333  -0.7698004   0.0000000), wk =   0.1111111
+        k(   15) = (   0.3333333  -0.5773503   0.0000000), wk =   0.1111111
+        k(   16) = (   0.3333333  -0.3849002   0.0000000), wk =   0.1111111
+        k(   17) = (  -0.5000000   0.2886751   0.0000000), wk =   0.0555556
+        k(   18) = (  -0.5000000   0.4811252   0.0000000), wk =   0.1111111
+        k(   19) = (  -0.5000000   0.6735753   0.0000000), wk =   0.1111111
+        k(   20) = (  -0.5000000  -0.2886751   0.0000000), wk =   0.0555556
+
+     Dense  grid:  1426545 G-vectors     FFT dimensions: ( 108, 108, 288)
+
+     Smooth grid:   504497 G-vectors     FFT dimensions: (  75,  75, 200)
+
+     Estimated max dynamical RAM per process >       1.12 GB
+
+     Estimated total dynamical RAM >      16.85 GB
+
+     Initial potential from superposition of free atoms
+
+     starting charge     405.9960, renormalised to     406.0000
+
+     negative rho (up, down):  2.896E-03 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.0000 Ry au,          0.0001 Debye
+        Dipole field          0.0000 Ry au, 
+
+        Potential amp.       -0.0000 Ry
+        Total length         41.6591 bohr
+
+     Starting wfcs are  334 randomized atomic wfcs
+     Checking if some PAW data can be deallocated... 
+
+     total cpu time spent up to now is       52.9 secs
+
+     per-process dynamical memory:   767.8 Mb
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap

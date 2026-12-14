@@ -1,0 +1,4 @@
+job,calc_dir,model,label
+b5,mp0_bridge,mp0_medium,Au111_bridge_para
+b6,mp0_hcp,mp0_medium,Au111_hcp_para
+b7,mpa0_bridge,mpa0_medium,Au111_bridge_para

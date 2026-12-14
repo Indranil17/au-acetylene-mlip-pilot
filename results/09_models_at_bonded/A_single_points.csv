@@ -1,0 +1,13 @@
+model,structure,E_ads_model_at_PBE_geom_eV,E_ads_PBE_eV,error_eV,force_rmse_vs_PBE_meV_per_A,reading
+mp0_medium,bridge_b5,-1.3558,-0.1977,-1.1581,67.4,overbinds
+mp0_medium,hcp_b6,-1.383,-0.1871,-1.1959,83.2,overbinds
+mp0_medium,bridge_b7,-1.3598,-0.1977,-1.1621,67.4,overbinds
+mpa0_medium,bridge_b5,-1.4281,-0.1977,-1.2304,86.5,overbinds
+mpa0_medium,hcp_b6,-1.4627,-0.1871,-1.2756,77.4,overbinds
+mpa0_medium,bridge_b7,-1.4308,-0.1977,-1.2331,87.5,overbinds
+mh1_omat_pbe,bridge_b5,-0.09,-0.1977,0.1077,27.3,intermediate
+mh1_omat_pbe,hcp_b6,-0.1568,-0.1871,0.0303,30.7,agrees
+mh1_omat_pbe,bridge_b7,-0.0876,-0.1977,0.1101,27.1,intermediate
+mh1_oc20,bridge_b5,0.165,-0.1977,0.3627,71.9,underbinds
+mh1_oc20,hcp_b6,0.1624,-0.1871,0.3495,78.2,underbinds
+mh1_oc20,bridge_b7,0.1616,-0.1977,0.3593,72.0,underbinds

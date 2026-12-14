@@ -1,0 +1,4 @@
+job,calc,model,bfgs_energies,converged,finished,E_ads_start_eV,E_ads_PBE_final_eV,E_ads_model_own_min_eV,model_minus_PBE_final_eV,batchA_physisorbed_PBE_eV,closest_C_Au_A,n_au_within_2p8,CC_A,fmax_eV_A,reading
+b5,mp0_bridge,mp0_medium,17,True,True,-0.1386,-0.1977,-1.3746,-1.1769,-0.0281,2.091,2,1.311,0.026,bonded in PBE
+b6,mp0_hcp,mp0_medium,27,True,True,-0.0958,-0.1871,-1.4276,-1.2405,-0.0292,2.095,3,1.347,0.025,bonded in PBE
+b7,mpa0_bridge,mpa0_medium,14,True,True,-0.1498,-0.1977,-1.4765,-1.2788,-0.0281,2.092,2,1.312,0.025,bonded in PBE

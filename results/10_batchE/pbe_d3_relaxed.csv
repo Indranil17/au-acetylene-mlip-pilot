@@ -1,0 +1,4 @@
+calc,steps,E_ads_PBE_D3_start_geometry_eV,E_ads_PBE_D3_relaxed_eV,relaxation_gain_eV,closest_C_Au_A,n_au_contact,CC_A,fmax_free_meV_per_A,type,became_bonded
+d3_bonded_bridge,22,-0.5459,-0.6759,-0.13,2.087,2,1.313,21.9,bonded,False
+d3_bonded_hcp,23,-0.5414,-0.6618,-0.1204,2.097,3,1.335,24.4,bonded,False
+d3_phys_top,31,-0.1773,-0.3628,-0.1856,2.885,0,1.213,22.5,intermediate,False

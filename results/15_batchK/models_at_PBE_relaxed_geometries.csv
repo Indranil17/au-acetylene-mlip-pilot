@@ -1,0 +1,17 @@
+model,calc,E_ads_model_eV,E_ads_PBE_relaxed_eV,error_eV,reading
+mp0_medium,s211_3,-0.5196,-0.1549,-0.3647,overbinds
+mp0_medium,s211_4,-0.5634,-0.1891,-0.3743,overbinds
+mp0_medium,s211_7,-0.0279,-0.0287,0.0008,agrees
+mp0_medium,s211_8,-0.0874,-0.0518,-0.0356,agrees
+mpa0_medium,s211_3,-1.0759,-0.1549,-0.921,overbinds
+mpa0_medium,s211_4,-1.2284,-0.1891,-1.0393,overbinds
+mpa0_medium,s211_7,-0.39,-0.0287,-0.3613,overbinds
+mpa0_medium,s211_8,-0.5284,-0.0518,-0.4766,overbinds
+mh1_omat_pbe,s211_3,-0.1026,-0.1549,0.0523,agrees
+mh1_omat_pbe,s211_4,-0.1508,-0.1891,0.0383,agrees
+mh1_omat_pbe,s211_7,-0.0278,-0.0287,0.0009,agrees
+mh1_omat_pbe,s211_8,-0.0338,-0.0518,0.018,agrees
+mh1_oc20,s211_3,0.0525,-0.1549,0.2074,intermediate
+mh1_oc20,s211_4,0.001,-0.1891,0.1901,intermediate
+mh1_oc20,s211_7,0.0227,-0.0287,0.0514,agrees
+mh1_oc20,s211_8,0.0492,-0.0518,0.101,intermediate

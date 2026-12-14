@@ -1,0 +1,7 @@
+job,calc,model,site,site_kept,n_au_contact,E_ads_model_eV,E_ads_PBE_at_model_geometry_eV,error_model_minus_PBE_eV,PBE_force_max_component_eV_A,PBE_force_rms_eV_A,PBE_force_rms_on_C_eV_A,verdict,E_total_Ry
+b3,mp0_top,mp0_medium,top,True,1,-0.5373,0.4962,-1.0335,1.58,0.246,0.981,spurious,-27943.57533754
+b3,mp0_bridge,mp0_medium,bridge,True,2,-1.3746,-0.1386,-1.236,0.309,0.088,0.065,spurious,-27943.62199459
+b3,mp0_hcp,mp0_medium,hcp,True,3,-1.4276,-0.0958,-1.3318,0.616,0.122,0.386,spurious,-27943.61884808
+b4,mpa0_top,mpa0_medium,top,True,1,-0.9161,0.1425,-1.0586,0.375,0.085,0.277,spurious,-27943.6013389
+b4,mpa0_bridge,mpa0_medium,bridge,True,2,-1.4765,-0.1498,-1.3267,0.307,0.085,0.168,spurious,-27943.62282235
+b4,mpa0_hcp,mpa0_medium,hcp,False,2,-1.4757,-0.1479,-1.3278,0.315,0.084,0.161,spurious,-27943.62267837

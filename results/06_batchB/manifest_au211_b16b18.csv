@@ -1,0 +1,17 @@
+job,calc_dir,kind,natoms,source
+b16,bulk_a4.10,bulk,1,a = 4.10
+b16,bulk_a4.12,bulk,1,a = 4.12
+b16,bulk_a4.14,bulk,1,a = 4.14
+b16,bulk_a4.16,bulk,1,a = 4.16
+b16,bulk_a4.18,bulk,1,a = 4.18
+b16,bulk_a4.20,bulk,1,a = 4.20
+b16,bulk_a4.22,bulk,1,a = 4.22
+b16,c211_clean,clean_relax,36,Tier 1 builder structure Au211_clean
+b17,s211_1,single_point,40,Au211_terrace_top_perp MP0_start E_ads(MH-1) -0.5201
+b17,s211_2,single_point,40,Au211_terrace_top_para MP0_start E_ads(MH-1) -0.4742
+b17,s211_3,single_point,40,Au211_edge_top_alongedge builder_start E_ads(MH-1) -0.1042
+b17,s211_4,single_point,40,Au211_edge_top_acrossedge builder_start E_ads(MH-1) -0.152
+b18,s211_5,single_point,40,Au211_edge_terrace_bridge_para builder_start E_ads(MH-1) -0.1659
+b18,s211_6,single_point,40,Au211_edge_bridge_acrossedge MP0_start E_ads(MH-1) 0.0568
+b18,s211_7,single_point,40,Au211_terrace_top_para builder_start E_ads(MH-1) -0.0245
+b18,s211_8,single_point,40,Au211_edge_bridge_alongedge builder_start E_ads(MH-1) -0.0338

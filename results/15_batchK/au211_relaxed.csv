@@ -1,0 +1,5 @@
+calc,job,energies,finished,bfgs_converged,G1_first_minus_single_point_meV,fmax_meV_per_A,fixed_moved_A,G1_pass,G2_converged,E_ads_PBE_single_point_eV,E_ads_PBE_last_eV,gain_eV,gain_vs_prediction,closest_C_Au_before_A,closest_C_Au_after_A,type_before,type_after,adsorbate_rms_A,R3,E_ads_MH1_own_eV,R1_error_eV,R1_reading,dD3_eV,E_ads_PBE_D3_not_relaxed_eV
+s211_3,b27,20,True,True,0.0,22.3,3.187358708078847e-07,True,True,-0.1452,-0.1549,-0.0098,as predicted,2.399,2.425,bonded,bonded,0.058,the same minimum,-0.1042,0.0507,agrees,-0.3071,-0.462
+s211_4,b28,17,True,True,0.0,23.5,3.187358708078847e-07,True,True,-0.1801,-0.1891,-0.009,as predicted,2.369,2.367,bonded,bonded,0.039,the same minimum,-0.152,0.0371,agrees,-0.3205,-0.5096
+s211_7,b29,9,True,True,0.0,23.6,3.187358708078847e-07,True,True,-0.0242,-0.0287,-0.0045,as predicted,4.133,4.087,physisorbed,physisorbed,0.017,the same minimum,-0.0245,0.0042,agrees,-0.1948,-0.2235
+s211_8,b30,32,True,True,0.0,22.0,3.187358708078847e-07,True,True,-0.0234,-0.0518,-0.0285,as predicted,2.915,3.272,intermediate,physisorbed,0.33,different structure,-0.0338,0.018,agrees,-0.2356,-0.2874

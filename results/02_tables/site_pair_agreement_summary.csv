@@ -1,0 +1,7 @@
+model_a,model_b,pairs,opposite_sign,clear_disagreement,either_gt_threshold,mean_abs_diff_of_diffs_eV
+mh1_oc20,mpa0_medium,18,7,2,15,0.6286
+mh1_omat_pbe,mh1_oc20,18,6,0,7,0.0525
+mh1_omat_pbe,mpa0_medium,18,7,3,16,0.6332
+mp0_medium,mh1_oc20,18,6,2,14,0.7749
+mp0_medium,mh1_omat_pbe,18,10,4,16,0.8099
+mp0_medium,mpa0_medium,18,3,1,16,0.4035

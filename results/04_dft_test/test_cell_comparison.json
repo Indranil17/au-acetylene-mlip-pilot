@@ -1,0 +1,77 @@
+{
+ "timing": {
+  "ads_e50_k4": {
+   "wall_s": 732.33,
+   "iterations": 22
+  },
+  "clean_e50_k4": {
+   "wall_s": 827.98,
+   "iterations": 23
+  },
+  "gas_e50": {
+   "wall_s": 6.76,
+   "iterations": 13
+  },
+  "ads_e60_k4": {
+   "wall_s": 1040.67,
+   "iterations": 21
+  },
+  "clean_e60_k4": {
+   "wall_s": 1168.81,
+   "iterations": 20
+  },
+  "gas_e60": {
+   "wall_s": 10.06,
+   "iterations": 15
+  },
+  "ads_e50_k6": {
+   "wall_s": 1273.56,
+   "iterations": 22
+  }
+ },
+ "E_ads_PBE_e50_eV": 0.4821660360189526,
+ "E_ads_PBE_e60_eV": 0.4827478154260234,
+ "dE_ads_cutoff_eV": 0.000581779407070826,
+ "force_change_cutoff_rmse_meV_per_A": 0.7388668031577202,
+ "force_change_cutoff_max_meV_per_A": 3.93275972059115,
+ "dE_total_k6_minus_k4_eV": -0.21131070010596886,
+ "force_change_k_rmse_meV_per_A": 25.25176283942526,
+ "models": {
+  "mp0_medium": {
+   "E_ads_at_MP0_geometry_eV": -0.5372829654857725,
+   "E_ads_error_vs_PBE_eV": -1.019449001504725,
+   "force_rmse_all_meV_per_A": 235.1958129722052,
+   "force_rmse_Au_meV_per_A": 89.67250277804607,
+   "force_rmse_C_meV_per_A": 955.4201284295066,
+   "force_rmse_H_meV_per_A": 220.84598118204332,
+   "force_rms_dft_all_meV_per_A": 241.84224365685418
+  },
+  "mh1_omat_pbe": {
+   "E_ads_at_MP0_geometry_eV": 0.5552205158557157,
+   "E_ads_error_vs_PBE_eV": 0.07305447983676316,
+   "force_rmse_all_meV_per_A": 37.2611085593772,
+   "force_rmse_Au_meV_per_A": 25.48364609369871,
+   "force_rmse_C_meV_per_A": 126.34483945292926,
+   "force_rmse_H_meV_per_A": 10.737496773803715,
+   "force_rms_dft_all_meV_per_A": 241.84224365685418
+  },
+  "mh1_oc20": {
+   "E_ads_at_MP0_geometry_eV": 0.7003340205983513,
+   "E_ads_error_vs_PBE_eV": 0.21816798457939868,
+   "force_rmse_all_meV_per_A": 89.55727142384819,
+   "force_rmse_Au_meV_per_A": 80.89017115870097,
+   "force_rmse_C_meV_per_A": 181.64908541991525,
+   "force_rmse_H_meV_per_A": 98.16186042600118,
+   "force_rms_dft_all_meV_per_A": 241.84224365685418
+  },
+  "mpa0_medium": {
+   "E_ads_at_MP0_geometry_eV": -0.7629737557553895,
+   "E_ads_error_vs_PBE_eV": -1.245139791774342,
+   "force_rmse_all_meV_per_A": 100.21718868435383,
+   "force_rmse_Au_meV_per_A": 70.50178472972358,
+   "force_rmse_C_meV_per_A": 317.0352827358235,
+   "force_rmse_H_meV_per_A": 104.35179900294425,
+   "force_rms_dft_all_meV_per_A": 241.84224365685418
+  }
+ }
+}

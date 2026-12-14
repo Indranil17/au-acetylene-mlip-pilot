@@ -1,0 +1,129 @@
+{
+ "structures": {
+  "s211_3": {
+   "job": "b27",
+   "energies": 20,
+   "finished": true,
+   "bfgs_converged": true,
+   "G1_first_minus_single_point_meV": 0.0,
+   "fmax_meV_per_A": 22.3,
+   "fixed_moved_A": 3.187358708078847e-07,
+   "G1_pass": true,
+   "G2_converged": true,
+   "E_ads_PBE_single_point_eV": -0.1452,
+   "E_ads_PBE_last_eV": -0.1549,
+   "gain_eV": -0.0098,
+   "gain_vs_prediction": "as predicted",
+   "closest_C_Au_before_A": 2.399,
+   "closest_C_Au_after_A": 2.425,
+   "type_before": "bonded",
+   "type_after": "bonded",
+   "adsorbate_rms_A": 0.058,
+   "R3": "the same minimum",
+   "E_ads_MH1_own_eV": -0.1042,
+   "R1_error_eV": 0.0507,
+   "R1_reading": "agrees"
+  },
+  "s211_4": {
+   "job": "b28",
+   "energies": 17,
+   "finished": true,
+   "bfgs_converged": true,
+   "G1_first_minus_single_point_meV": 0.0,
+   "fmax_meV_per_A": 23.5,
+   "fixed_moved_A": 3.187358708078847e-07,
+   "G1_pass": true,
+   "G2_converged": true,
+   "E_ads_PBE_single_point_eV": -0.1801,
+   "E_ads_PBE_last_eV": -0.1891,
+   "gain_eV": -0.009,
+   "gain_vs_prediction": "as predicted",
+   "closest_C_Au_before_A": 2.369,
+   "closest_C_Au_after_A": 2.367,
+   "type_before": "bonded",
+   "type_after": "bonded",
+   "adsorbate_rms_A": 0.039,
+   "R3": "the same minimum",
+   "E_ads_MH1_own_eV": -0.152,
+   "R1_error_eV": 0.0371,
+   "R1_reading": "agrees"
+  },
+  "s211_7": {
+   "job": "b29",
+   "energies": 9,
+   "finished": true,
+   "bfgs_converged": true,
+   "G1_first_minus_single_point_meV": 0.0,
+   "fmax_meV_per_A": 23.6,
+   "fixed_moved_A": 3.187358708078847e-07,
+   "G1_pass": true,
+   "G2_converged": true,
+   "E_ads_PBE_single_point_eV": -0.0242,
+   "E_ads_PBE_last_eV": -0.0287,
+   "gain_eV": -0.0045,
+   "gain_vs_prediction": "as predicted",
+   "closest_C_Au_before_A": 4.133,
+   "closest_C_Au_after_A": 4.087,
+   "type_before": "physisorbed",
+   "type_after": "physisorbed",
+   "adsorbate_rms_A": 0.017,
+   "R3": "the same minimum",
+   "E_ads_MH1_own_eV": -0.0245,
+   "R1_error_eV": 0.0042,
+   "R1_reading": "agrees"
+  },
+  "s211_8": {
+   "job": "b30",
+   "energies": 32,
+   "finished": true,
+   "bfgs_converged": true,
+   "G1_first_minus_single_point_meV": 0.0,
+   "fmax_meV_per_A": 22.0,
+   "fixed_moved_A": 3.187358708078847e-07,
+   "G1_pass": true,
+   "G2_converged": true,
+   "E_ads_PBE_single_point_eV": -0.0234,
+   "E_ads_PBE_last_eV": -0.0518,
+   "gain_eV": -0.0285,
+   "gain_vs_prediction": "as predicted",
+   "closest_C_Au_before_A": 2.915,
+   "closest_C_Au_after_A": 3.272,
+   "type_before": "intermediate",
+   "type_after": "physisorbed",
+   "adsorbate_rms_A": 0.33,
+   "R3": "different structure",
+   "E_ads_MH1_own_eV": -0.0338,
+   "R1_error_eV": 0.018,
+   "R1_reading": "agrees"
+  }
+ },
+ "n_started": 4,
+ "n_converged_and_G1": 4,
+ "R1_verdict": "survives",
+ "ordering": {
+  "mh1_omat_pbe_own_minimum": {
+   "pairs_tested": 4,
+   "pairs_ordered_wrongly": 0
+  },
+  "mp0_medium": {
+   "pairs_tested": 4,
+   "pairs_ordered_wrongly": 0,
+   "mean_error_eV": -0.1934
+  },
+  "mpa0_medium": {
+   "pairs_tested": 4,
+   "pairs_ordered_wrongly": 0,
+   "mean_error_eV": -0.6996
+  },
+  "mh1_omat_pbe": {
+   "pairs_tested": 4,
+   "pairs_ordered_wrongly": 0,
+   "mean_error_eV": 0.0273
+  },
+  "mh1_oc20": {
+   "pairs_tested": 4,
+   "pairs_ordered_wrongly": 2,
+   "mean_error_eV": 0.1375
+  }
+ }
+}

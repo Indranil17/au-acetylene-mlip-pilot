@@ -1,0 +1,13 @@
+model,structure,E_ads_model_plus_D3_eV,E_ads_PBE_D3_eV,error_eV,reading
+mp0_medium,d3_bonded_bridge,-1.8179,-0.6759,-1.142,overbinds
+mp0_medium,d3_bonded_hcp,-1.8201,-0.6618,-1.1583,overbinds
+mp0_medium,d3_phys_top,-0.4385,-0.3628,-0.0757,agrees
+mpa0_medium,d3_bonded_bridge,-1.8829,-0.6759,-1.207,overbinds
+mpa0_medium,d3_bonded_hcp,-1.8766,-0.6618,-1.2148,overbinds
+mpa0_medium,d3_phys_top,-1.1021,-0.3628,-0.7393,overbinds
+mh1_omat_pbe,d3_bonded_bridge,-0.5509,-0.6759,0.125,intermediate
+mh1_omat_pbe,d3_bonded_hcp,-0.5639,-0.6618,0.0979,agrees
+mh1_omat_pbe,d3_phys_top,-0.3301,-0.3628,0.0327,agrees
+mh1_oc20,d3_bonded_bridge,-0.2718,-0.6759,0.4041,underbinds
+mh1_oc20,d3_bonded_hcp,-0.2587,-0.6618,0.4031,underbinds
+mh1_oc20,d3_phys_top,-0.1927,-0.3628,0.1701,intermediate

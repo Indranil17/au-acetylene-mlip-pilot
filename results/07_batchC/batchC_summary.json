@@ -1,0 +1,14 @@
+{
+ "n_done": 3,
+ "readings": {
+  "mp0_bridge": "bonded in PBE",
+  "mp0_hcp": "bonded in PBE",
+  "mpa0_bridge": "bonded in PBE"
+ },
+ "site_contrast": "0.011 eV between the bonded calculations ['mp0_bridge', 'mp0_hcp', 'mpa0_bridge'] (claim only if > 0.05 eV)",
+ "rule": {
+  "contact_A": 2.8,
+  "fallback_A": 3.0,
+  "margin_eV": 0.05
+ }
+}

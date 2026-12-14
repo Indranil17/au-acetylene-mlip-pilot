@@ -1,0 +1,37 @@
+{
+ "gates": {
+  "G1_first_energy": {
+   "d3_gas": true,
+   "d3_clean": true,
+   "d3_phys_top": true,
+   "d3_bonded_bridge": true,
+   "d3_bonded_hcp": true
+  },
+  "G2_converged_and_forces": {
+   "d3_bonded_bridge": true,
+   "d3_bonded_hcp": true,
+   "d3_phys_top": true
+  }
+ },
+ "readings": {
+  "site_contrast_bonded": {
+   "diff_eV": -0.0141,
+   "claim": false
+  }
+ },
+ "models": {
+  "mp0_medium|d3_bonded_bridge": "overbinds",
+  "mp0_medium|d3_bonded_hcp": "overbinds",
+  "mp0_medium|d3_phys_top": "agrees",
+  "mpa0_medium|d3_bonded_bridge": "overbinds",
+  "mpa0_medium|d3_bonded_hcp": "overbinds",
+  "mpa0_medium|d3_phys_top": "overbinds",
+  "mh1_omat_pbe|d3_bonded_bridge": "intermediate",
+  "mh1_omat_pbe|d3_bonded_hcp": "agrees",
+  "mh1_omat_pbe|d3_phys_top": "agrees",
+  "mh1_oc20|d3_bonded_bridge": "underbinds",
+  "mh1_oc20|d3_bonded_hcp": "underbinds",
+  "mh1_oc20|d3_phys_top": "intermediate"
+ },
+ "margin_eV": 0.05
+}

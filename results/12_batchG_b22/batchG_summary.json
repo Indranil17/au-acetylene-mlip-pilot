@@ -1,0 +1,54 @@
+{
+ "bulk": {
+  "a0_PBE_A": 4.1642,
+  "assumed_A": 4.16,
+  "reading": "assumption supported",
+  "energies_eV": {
+   "4.10": -10546.283084,
+   "4.12": -10546.292544,
+   "4.14": -10546.298227,
+   "4.16": -10546.300433,
+   "4.18": -10546.299398,
+   "4.20": -10546.295379,
+   "4.22": -10546.288559
+  }
+ },
+ "clean": {
+  "converged": true,
+  "steps": 4,
+  "fmax_meV_per_A": 25.1
+ },
+ "gate_D3_QE_vs_local": true,
+ "ordering": {
+  "mp0_medium": {
+   "pairs_tested": 24,
+   "pairs_ordered_wrongly": 5,
+   "mean_error_eV": -0.612
+  },
+  "mpa0_medium": {
+   "pairs_tested": 24,
+   "pairs_ordered_wrongly": 5,
+   "mean_error_eV": -0.9832
+  },
+  "mh1_omat_pbe": {
+   "pairs_tested": 24,
+   "pairs_ordered_wrongly": 0,
+   "mean_error_eV": 0.0072
+  },
+  "mh1_oc20": {
+   "pairs_tested": 24,
+   "pairs_ordered_wrongly": 1,
+   "mean_error_eV": 0.2127
+  }
+ },
+ "MH1_readings": {
+  "s211_1": "agrees",
+  "s211_2": "agrees",
+  "s211_3": "agrees",
+  "s211_4": "agrees",
+  "s211_5": "agrees",
+  "s211_6": "agrees",
+  "s211_7": "agrees",
+  "s211_8": "agrees"
+ }
+}

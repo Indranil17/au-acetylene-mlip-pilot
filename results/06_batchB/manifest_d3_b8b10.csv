@@ -1,0 +1,12 @@
+job,calc_dir,natoms
+b8,gas,4
+b8,clean,36
+b8,a_top,40
+b8,a_bridge,40
+b9,a_hcp,40
+b9,mp0_top,40
+b9,mp0_bridge,40
+b9,mp0_hcp,40
+b10,mpa0_top,40
+b10,mpa0_bridge,40
+b10,mpa0_hcp,40

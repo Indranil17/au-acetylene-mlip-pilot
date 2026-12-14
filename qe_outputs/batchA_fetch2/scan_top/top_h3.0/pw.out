@@ -1,0 +1,772 @@
+
+     Program PWSCF v.7.5 starts on  1Dec2026 at 15:22:18 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on      16 processor cores
+     Number of MPI processes:                16
+     Threads/MPI process:                     1
+
+     MPI processes distributed on     1 nodes
+     225868 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from pw.in
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     Presently no symmetry can be used with electric field
+
+     file Au.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  6S 5D renormalized
+     file C.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  2S 2P renormalized
+     file H.pbe-kjpaw_psl.1.0.0.UPF: wavefunction(s)  1S renormalized
+
+     K-points division:     npool     =       4
+     R & G space division:  proc/nbgrp/npool/nimage =       4
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     one sub-group per band group will be used
+     ELPA distributed-memory algorithm (size of sub-group:  2*  2 procs)
+
+
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min        1917     957    259               356635   126121   17947
+     Max        1921     958    260               356637   126130   17960
+     Sum        7675    3829   1039              1426545   504497   71821
+
+     Using Slab Decomposition
+
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =      16.6763  a.u.
+     unit-cell volume          =   10561.2223 (a.u.)^3
+     number of atoms/cell      =           40
+     number of atomic types    =            3
+     number of electrons       =       406.00
+     number of Kohn-Sham states=          244
+     kinetic-energy cutoff     =      50.0000  Ry
+     charge density cutoff     =     400.0000  Ry
+     scf convergence threshold =      1.0E-08
+     mixing beta               =       0.3000
+     number of iterations used =            8  local-TF  mixing
+     Exchange-correlation= SLA  PW   PBX  PBC
+                           (   1   4   3   4   0   0   0)
+
+     celldm(1)=  16.676252  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   1.000000   0.000000   0.000000 )  
+               a(2) = (   0.500000   0.866025   0.000000 )  
+               a(3) = (   0.000000   0.000000   2.629591 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.000000 -0.577350  0.000000 )  
+               b(2) = (  0.000000  1.154701  0.000000 )  
+               b(3) = (  0.000000  0.000000  0.380287 )  
+
+
+     PseudoPot. # 1 for Au read from file:
+     ../pseudo/Au.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 4db85c736373c707a97ce4c36c2a9d23
+     Pseudo is Projector augmented-wave + core cor, Zval = 11.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1279 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for C  read from file:
+     ../pseudo/C.pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 5f16ad9a65e90284d1d834d4ab3b0f7d
+     Pseudo is Projector augmented-wave + core cor, Zval =  4.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1073 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 3 for H  read from file:
+     ../pseudo/H.pbe-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: d81a744832360e4a8af0b0b5b123bc2a
+     Pseudo is Projector augmented-wave, Zval =  1.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3MaX
+     Shape of augmentation charge: PSQ
+     Using radial grid of  929 points,  2 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+     Au               11.00   196.96657     Au( 1.00)
+     C                 4.00    12.01100     C ( 1.00)
+     H                 1.00     1.00800     H ( 1.00)
+
+     No symmetry found
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        Au     tau(   1) = (   0.0000000   0.0000000   0.2266368  )
+         2        Au     tau(   2) = (   0.3333333   0.0000000   0.2266368  )
+         3        Au     tau(   3) = (   0.6666667   0.0000000   0.2266368  )
+         4        Au     tau(   4) = (   0.1666667   0.2886751   0.2266368  )
+         5        Au     tau(   5) = (   0.5000000   0.2886751   0.2266368  )
+         6        Au     tau(   6) = (   0.8333333   0.2886751   0.2266368  )
+         7        Au     tau(   7) = (   0.3333333   0.5773503   0.2266368  )
+         8        Au     tau(   8) = (   0.6666667   0.5773503   0.2266368  )
+         9        Au     tau(   9) = (   1.0000000   0.5773503   0.2266368  )
+        10        Au     tau(  10) = (   0.1666667   0.0962250   0.4988023  )
+        11        Au     tau(  11) = (   0.5000000   0.0962250   0.4988023  )
+        12        Au     tau(  12) = (   0.8333333   0.0962250   0.4988023  )
+        13        Au     tau(  13) = (   0.3333333   0.3849002   0.4988023  )
+        14        Au     tau(  14) = (   0.6666667   0.3849002   0.4988023  )
+        15        Au     tau(  15) = (   1.0000000   0.3849002   0.4988023  )
+        16        Au     tau(  16) = (   0.5000000   0.6735753   0.4988023  )
+        17        Au     tau(  17) = (   0.8333333   0.6735753   0.4988023  )
+        18        Au     tau(  18) = (   1.1666667   0.6735753   0.4988023  )
+        19        Au     tau(  19) = (   0.0000000   0.1924501   0.7709678  )
+        20        Au     tau(  20) = (   0.3333333   0.1924501   0.7709678  )
+        21        Au     tau(  21) = (   0.6666667   0.1924501   0.7709678  )
+        22        Au     tau(  22) = (   0.1666667   0.4811252   0.7709678  )
+        23        Au     tau(  23) = (   0.5000000   0.4811252   0.7709678  )
+        24        Au     tau(  24) = (   0.8333333   0.4811252   0.7709678  )
+        25        Au     tau(  25) = (   0.3333333   0.7698004   0.7709678  )
+        26        Au     tau(  26) = (   0.6666667   0.7698004   0.7709678  )
+        27        Au     tau(  27) = (   1.0000000   0.7698004   0.7709678  )
+        28        Au     tau(  28) = (   0.0000000   0.0000000   1.0431334  )
+        29        Au     tau(  29) = (   0.3333333   0.0000000   1.0431334  )
+        30        Au     tau(  30) = (   0.6666667   0.0000000   1.0431334  )
+        31        Au     tau(  31) = (   0.1666667   0.2886751   1.0431334  )
+        32        Au     tau(  32) = (   0.5000000   0.2886751   1.0431334  )
+        33        Au     tau(  33) = (   0.8333333   0.2886751   1.0431334  )
+        34        Au     tau(  34) = (   0.3333333   0.5773503   1.0431334  )
+        35        Au     tau(  35) = (   0.6666667   0.5773503   1.0431334  )
+        36        Au     tau(  36) = (   1.0000000   0.5773503   1.0431334  )
+        37        C      tau(  37) = (  -0.0689066   0.0000000   1.3830886  )
+        38        C      tau(  38) = (   0.0689066   0.0000000   1.3830886  )
+        39        H      tau(  39) = (   0.1896939   0.0000000   1.3830886  )
+        40        H      tau(  40) = (  -0.1896939   0.0000000   1.3830886  )
+
+     number of k points=    20  Marzari-Vanderbilt smearing, width (Ry)=  0.0100
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0555556
+        k(    2) = (   0.0000000   0.1924501   0.0000000), wk =   0.1111111
+        k(    3) = (   0.0000000   0.3849002   0.0000000), wk =   0.1111111
+        k(    4) = (   0.0000000  -0.5773503   0.0000000), wk =   0.0555556
+        k(    5) = (   0.1666667  -0.0962250   0.0000000), wk =   0.1111111
+        k(    6) = (   0.1666667   0.0962250   0.0000000), wk =   0.1111111
+        k(    7) = (   0.1666667   0.2886751   0.0000000), wk =   0.1111111
+        k(    8) = (   0.1666667  -0.6735753   0.0000000), wk =   0.1111111
+        k(    9) = (   0.1666667  -0.4811252   0.0000000), wk =   0.1111111
+        k(   10) = (   0.1666667  -0.2886751   0.0000000), wk =   0.1111111
+        k(   11) = (   0.3333333  -0.1924501   0.0000000), wk =   0.1111111
+        k(   12) = (   0.3333333  -0.0000000   0.0000000), wk =   0.1111111
+        k(   13) = (   0.3333333   0.1924501   0.0000000), wk =   0.1111111
+        k(   14) = (   0.3333333  -0.7698004   0.0000000), wk =   0.1111111
+        k(   15) = (   0.3333333  -0.5773503   0.0000000), wk =   0.1111111
+        k(   16) = (   0.3333333  -0.3849002   0.0000000), wk =   0.1111111
+        k(   17) = (  -0.5000000   0.2886751   0.0000000), wk =   0.0555556
+        k(   18) = (  -0.5000000   0.4811252   0.0000000), wk =   0.1111111
+        k(   19) = (  -0.5000000   0.6735753   0.0000000), wk =   0.1111111
+        k(   20) = (  -0.5000000  -0.2886751   0.0000000), wk =   0.0555556
+
+     Dense  grid:  1426545 G-vectors     FFT dimensions: ( 108, 108, 288)
+
+     Smooth grid:   504497 G-vectors     FFT dimensions: (  75,  75, 200)
+
+     Estimated max dynamical RAM per process >       1.12 GB
+
+     Estimated total dynamical RAM >      16.85 GB
+
+     Initial potential from superposition of free atoms
+
+     starting charge     405.9960, renormalised to     406.0000
+
+     negative rho (up, down):  2.717E-03 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.0000 Ry au,          0.0001 Debye
+        Dipole field          0.0000 Ry au, 
+
+        Potential amp.       -0.0000 Ry
+        Total length         41.6591 bohr
+
+     Starting wfcs are  334 randomized atomic wfcs
+     Checking if some PAW data can be deallocated... 
+
+     total cpu time spent up to now is       52.3 secs
+
+     per-process dynamical memory:   767.8 Mb
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.00E-02,  avg # of iterations =  3.9
+
+     Threshold (ethr) on eigenvalues was too large:
+     Diagonalizing with lowered threshold
+
+     Davidson diagonalization with overlap
+     ethr =  5.54E-04,  avg # of iterations =  4.5
+
+     negative rho (up, down):  6.514E-03 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.1217 Ry au,          0.3094 Debye
+        Dipole field          0.0001 Ry au, 
+
+        Potential amp.       -0.0121 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is      283.0 secs
+
+     total energy              =  -27943.88112902 Ry
+     estimated scf accuracy    <       2.65530365 Ry
+
+     iteration #  2     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  6.54E-04,  avg # of iterations =  1.4
+
+     negative rho (up, down):  2.327E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.5574 Ry au,          1.4169 Debye
+        Dipole field          0.0007 Ry au, 
+
+        Potential amp.       -0.0553 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is      380.1 secs
+
+     total energy              =  -27943.25211924 Ry
+     estimated scf accuracy    <       1.48185875 Ry
+
+     iteration #  3     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  3.65E-04,  avg # of iterations = 11.9
+
+     negative rho (up, down):  2.302E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.5570 Ry au,          1.4157 Debye
+        Dipole field          0.0007 Ry au, 
+
+        Potential amp.       -0.0552 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is      536.1 secs
+
+     total energy              =  -27943.62932040 Ry
+     estimated scf accuracy    <       0.24952233 Ry
+
+     iteration #  4     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     c_bands:  1 eigenvalues not converged
+     ethr =  6.15E-05,  avg # of iterations = 10.8
+
+     negative rho (up, down):  2.161E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.5180 Ry au,          1.3166 Debye
+        Dipole field          0.0006 Ry au, 
+
+        Potential amp.       -0.0514 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is      683.8 secs
+
+     total energy              =  -27943.65171867 Ry
+     estimated scf accuracy    <       0.27840735 Ry
+
+     iteration #  5     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  6.15E-05,  avg # of iterations =  1.1
+
+     negative rho (up, down):  1.766E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.1705 Ry au,          0.4333 Debye
+        Dipole field          0.0002 Ry au, 
+
+        Potential amp.       -0.0169 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is      779.5 secs
+
+     total energy              =  -27943.71071491 Ry
+     estimated scf accuracy    <       0.23860945 Ry
+
+     iteration #  6     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.88E-05,  avg # of iterations =  3.6
+
+     negative rho (up, down):  2.163E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.0147 Ry au,          0.0373 Debye
+        Dipole field          0.0000 Ry au, 
+
+        Potential amp.       -0.0015 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is      940.1 secs
+
+     total energy              =  -27944.56895189 Ry
+     estimated scf accuracy    <       0.90315379 Ry
+
+     iteration #  7     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.88E-05,  avg # of iterations =  5.0
+
+     negative rho (up, down):  2.270E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.1429 Ry au,          0.3633 Debye
+        Dipole field          0.0002 Ry au, 
+
+        Potential amp.       -0.0142 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     1115.7 secs
+
+     total energy              =  -27944.73625974 Ry
+     estimated scf accuracy    <       3.04449565 Ry
+
+     iteration #  8     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.88E-05,  avg # of iterations =  2.1
+
+     negative rho (up, down):  2.669E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.1624 Ry au,          0.4129 Debye
+        Dipole field          0.0002 Ry au, 
+
+        Potential amp.       -0.0161 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     1216.1 secs
+
+     total energy              =  -27944.99618345 Ry
+     estimated scf accuracy    <       2.95811073 Ry
+
+     iteration #  9     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.88E-05,  avg # of iterations =  2.0
+
+     negative rho (up, down):  2.588E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.3288 Ry au,          0.8356 Debye
+        Dipole field          0.0004 Ry au, 
+
+        Potential amp.       -0.0326 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     1317.3 secs
+
+     total energy              =  -27944.29096866 Ry
+     estimated scf accuracy    <       3.63648725 Ry
+
+     iteration # 10     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.88E-05,  avg # of iterations =  2.0
+
+     negative rho (up, down):  4.058E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.5601 Ry au,          1.4236 Debye
+        Dipole field          0.0007 Ry au, 
+
+        Potential amp.       -0.0555 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     1431.0 secs
+
+     total energy              =  -27943.55090868 Ry
+     estimated scf accuracy    <       2.18765432 Ry
+
+     iteration # 11     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.88E-05,  avg # of iterations =  3.5
+
+     negative rho (up, down):  3.525E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.6167 Ry au,          1.5674 Debye
+        Dipole field          0.0007 Ry au, 
+
+        Potential amp.       -0.0611 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     1577.7 secs
+
+     total energy              =  -27943.46221489 Ry
+     estimated scf accuracy    <       0.51297388 Ry
+
+     iteration # 12     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.88E-05,  avg # of iterations =  5.2
+
+     negative rho (up, down):  3.218E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.6377 Ry au,          1.6210 Debye
+        Dipole field          0.0008 Ry au, 
+
+        Potential amp.       -0.0632 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     1736.3 secs
+
+     total energy              =  -27943.56746887 Ry
+     estimated scf accuracy    <       0.02487680 Ry
+
+     iteration # 13     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     c_bands:  1 eigenvalues not converged
+     c_bands:  2 eigenvalues not converged
+     c_bands:  2 eigenvalues not converged
+     c_bands:  3 eigenvalues not converged
+     ethr =  6.13E-06,  avg # of iterations = 18.6
+
+     negative rho (up, down):  2.761E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.5615 Ry au,          1.4271 Debye
+        Dipole field          0.0007 Ry au, 
+
+        Potential amp.       -0.0557 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     2065.8 secs
+
+     total energy              =  -27943.60199608 Ry
+     estimated scf accuracy    <       0.05668179 Ry
+
+     iteration # 14     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     c_bands:  1 eigenvalues not converged
+     c_bands:  1 eigenvalues not converged
+     ethr =  6.13E-06,  avg # of iterations =  8.2
+
+     negative rho (up, down):  2.296E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.4863 Ry au,          1.2361 Debye
+        Dipole field          0.0006 Ry au, 
+
+        Potential amp.       -0.0482 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     2209.3 secs
+
+     total energy              =  -27943.61117439 Ry
+     estimated scf accuracy    <       0.00338328 Ry
+
+     iteration # 15     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     c_bands:  3 eigenvalues not converged
+     c_bands:  2 eigenvalues not converged
+     ethr =  8.33E-07,  avg # of iterations = 13.7
+
+     negative rho (up, down):  1.709E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.3922 Ry au,          0.9968 Debye
+        Dipole field          0.0005 Ry au, 
+
+        Potential amp.       -0.0389 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     2481.3 secs
+
+     total energy              =  -27943.61533320 Ry
+     estimated scf accuracy    <       0.01619447 Ry
+
+     iteration # 16     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     c_bands:  2 eigenvalues not converged
+     ethr =  8.33E-07,  avg # of iterations = 13.9
+
+     negative rho (up, down):  1.696E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.4082 Ry au,          1.0374 Debye
+        Dipole field          0.0005 Ry au, 
+
+        Potential amp.       -0.0405 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     2605.0 secs
+
+     total energy              =  -27943.60980823 Ry
+     estimated scf accuracy    <       0.01122461 Ry
+
+     iteration # 17     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  8.33E-07,  avg # of iterations =  5.5
+
+     negative rho (up, down):  1.281E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.3693 Ry au,          0.9387 Debye
+        Dipole field          0.0004 Ry au, 
+
+        Potential amp.       -0.0366 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     2753.9 secs
+
+     total energy              =  -27943.61092279 Ry
+     estimated scf accuracy    <       0.00094052 Ry
+
+     iteration # 18     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.32E-07,  avg # of iterations =  9.4
+
+     negative rho (up, down):  1.003E-02 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.3303 Ry au,          0.8394 Debye
+        Dipole field          0.0004 Ry au, 
+
+        Potential amp.       -0.0327 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     2956.3 secs
+
+     total energy              =  -27943.61126972 Ry
+     estimated scf accuracy    <       0.00056495 Ry
+
+     iteration # 19     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     c_bands:  1 eigenvalues not converged
+     ethr =  1.39E-07,  avg # of iterations = 14.5
+
+     negative rho (up, down):  6.327E-03 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.2896 Ry au,          0.7361 Debye
+        Dipole field          0.0003 Ry au, 
+
+        Potential amp.       -0.0287 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     3113.2 secs
+
+     total energy              =  -27943.61150709 Ry
+     estimated scf accuracy    <       0.00012694 Ry
+
+     iteration # 20     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  3.13E-08,  avg # of iterations =  9.2
+
+     negative rho (up, down):  5.609E-03 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.3048 Ry au,          0.7748 Debye
+        Dipole field          0.0004 Ry au, 
+
+        Potential amp.       -0.0302 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     3312.6 secs
+
+     total energy              =  -27943.61116968 Ry
+     estimated scf accuracy    <       0.00079960 Ry
+
+     iteration # 21     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  3.13E-08,  avg # of iterations =  5.0
+
+     negative rho (up, down):  4.421E-03 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.2997 Ry au,          0.7617 Debye
+        Dipole field          0.0004 Ry au, 
+
+        Potential amp.       -0.0297 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     3482.1 secs
+
+     total energy              =  -27943.61132672 Ry
+     estimated scf accuracy    <       0.00001126 Ry
+
+     iteration # 22     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.77E-09,  avg # of iterations =  7.3
+
+     negative rho (up, down):  4.064E-03 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.2964 Ry au,          0.7534 Debye
+        Dipole field          0.0004 Ry au, 
+
+        Potential amp.       -0.0294 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     3715.4 secs
+
+     total energy              =  -27943.61133688 Ry
+     estimated scf accuracy    <       0.00000870 Ry
+
+     iteration # 23     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.14E-09,  avg # of iterations =  4.8
+
+     negative rho (up, down):  3.507E-03 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.3018 Ry au,          0.7670 Debye
+        Dipole field          0.0004 Ry au, 
+
+        Potential amp.       -0.0299 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     3872.8 secs
+
+     total energy              =  -27943.61132600 Ry
+     estimated scf accuracy    <       0.00002655 Ry
+
+     iteration # 24     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.14E-09,  avg # of iterations =  4.6
+
+     negative rho (up, down):  3.056E-03 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.2979 Ry au,          0.7572 Debye
+        Dipole field          0.0004 Ry au, 
+
+        Potential amp.       -0.0295 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     4057.0 secs
+
+     total energy              =  -27943.61133260 Ry
+     estimated scf accuracy    <       0.00001414 Ry
+
+     iteration # 25     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.14E-09,  avg # of iterations =  4.4
+
+     negative rho (up, down):  2.891E-03 0.000E+00
+
+     Adding external electric field
+
+     Computed dipole along edir(3) : 
+        Dipole                0.2973 Ry au,          0.7557 Debye
+        Dipole field          0.0004 Ry au, 
+
+        Potential amp.       -0.0295 Ry
+        Total length         41.6591 bohr
+
+
+     total cpu time spent up to now is     4195.8 secs
+
+     total energy              =  -27943.61133702 Ry
+     estimated scf accuracy    <       0.00000032 Ry
+
+     iteration # 26     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap

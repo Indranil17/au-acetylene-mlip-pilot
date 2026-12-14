@@ -1,0 +1,10 @@
+calc,kind,site,E_ads_PBE_eV,dD3_QE_eV,dD3_local_eV,QE_minus_local_meV,E_ads_PBE_D3_eV,E_ads_model_own_min_eV,model_minus_PBE_eV,model_minus_PBE_D3_eV
+a_top,PBE-relaxed physisorbed (Batch A),top,-0.0387,-0.2275,-0.2275,0.0,-0.2662,,,
+a_bridge,PBE-relaxed physisorbed (Batch A),bridge,-0.0281,-0.1873,-0.1873,0.0,-0.2154,,,
+a_hcp,PBE-relaxed physisorbed (Batch A),hcp,-0.0292,-0.1943,-0.1943,-0.0,-0.2235,,,
+mp0_top,model-relaxed bonded (Batch B),top,0.4962,-0.3072,-0.3072,-0.0,0.1891,-0.5373,-1.0335,-0.7264
+mp0_bridge,model-relaxed bonded (Batch B),bridge,-0.1386,-0.3263,-0.3263,-0.0,-0.4649,-1.3746,-1.236,-0.9097
+mp0_hcp,model-relaxed bonded (Batch B),hcp,-0.0957,-0.3308,-0.3308,-0.0,-0.4265,-1.4276,-1.3319,-1.0011
+mpa0_top,model-relaxed bonded (Batch B),top,0.1425,-0.3769,-0.3769,-0.0,-0.2344,-0.9161,-1.0586,-0.6817
+mpa0_bridge,model-relaxed bonded (Batch B),bridge,-0.1498,-0.4115,-0.4115,-0.0,-0.5613,-1.4765,-1.3267,-0.9152
+mpa0_hcp,model-relaxed bonded (Batch B),hcp,-0.1479,-0.4151,-0.4151,-0.0,-0.563,-1.4757,-1.3278,-0.9127

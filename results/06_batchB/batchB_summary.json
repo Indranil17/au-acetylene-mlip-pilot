@@ -1,0 +1,17 @@
+{
+ "n_done": 6,
+ "n_expected": 6,
+ "rule": {
+  "tol_E_eV": 0.25,
+  "tol_F_eV_A": 0.25
+ },
+ "verdicts": {
+  "mp0_top": "spurious",
+  "mp0_bridge": "spurious",
+  "mp0_hcp": "spurious",
+  "mpa0_top": "spurious",
+  "mpa0_bridge": "spurious",
+  "mpa0_hcp": "spurious"
+ },
+ "mp0_top_vs_test_cell_meV": 0.0
+}

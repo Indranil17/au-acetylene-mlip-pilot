@@ -1,0 +1,9 @@
+model,start,converged,steps,E_ads_own_min_eV,E_ads_PBE_bonded_eV,model_minus_PBE_eV,closest_C_Au_A,n_au_contact,CC_A,max_molecule_displacement_A,model_physisorbed_E_ads_eV,reading,seconds
+mp0_medium,bridge_b5,True,18,-1.3754,-0.1977,-1.1777,2.104,2,1.312,0.037,,keeps a bonded minimum,17
+mp0_medium,hcp_b6,True,38,-1.4293,-0.1871,-1.2422,2.12,3,1.363,0.127,,keeps a bonded minimum,35
+mpa0_medium,bridge_b5,True,19,-1.4775,-0.1977,-1.2798,2.142,2,1.311,0.078,,keeps a bonded minimum,18
+mpa0_medium,hcp_b6,True,32,-1.5347,-0.1871,-1.3476,2.125,3,1.366,0.073,,keeps a bonded minimum,31
+mh1_omat_pbe,bridge_b5,True,17,-0.099,-0.1977,0.0987,2.087,2,1.311,0.052,-0.0148,keeps a bonded minimum,21
+mh1_omat_pbe,hcp_b6,True,19,-0.1653,-0.1871,0.0218,2.088,3,1.356,0.052,-0.0126,keeps a bonded minimum,24
+mh1_oc20,bridge_b5,True,29,0.1666,-0.1977,0.3643,2.101,2,1.317,0.123,0.001,intermediate,35
+mh1_oc20,hcp_b6,True,60,0.0998,-0.1871,0.2869,2.109,3,1.369,0.225,0.0012,intermediate,75

@@ -1,0 +1,17 @@
+label,source,converged,E_ads_MH1_omat_pbe_eV,closest_C_Au_A,n_au_contact,CC_A,type
+Au211_edge_top_alongedge,builder_start,True,-0.1042,2.399,1,1.224,bonded
+Au211_edge_top_alongedge,MP0_start,True,-0.1024,2.41,1,1.224,bonded
+Au211_edge_top_acrossedge,builder_start,True,-0.152,2.369,1,1.223,bonded
+Au211_edge_top_acrossedge,MP0_start,True,-0.1526,2.376,1,1.223,bonded
+Au211_terrace_top_para,builder_start,True,-0.0245,4.133,0,1.206,physisorbed
+Au211_terrace_top_para,MP0_start,True,-0.4742,2.066,3,1.363,bonded
+Au211_terrace_top_perp,builder_start,True,-0.0194,4.025,0,1.206,physisorbed
+Au211_terrace_top_perp,MP0_start,True,-0.5201,2.074,2,1.307,bonded
+Au211_edge_bridge_alongedge,builder_start,True,-0.0338,2.915,0,1.213,intermediate
+Au211_edge_bridge_alongedge,MP0_start,True,-0.5205,2.075,2,1.307,bonded
+Au211_edge_bridge_acrossedge,builder_start,True,-0.0379,3.314,0,1.21,physisorbed
+Au211_edge_bridge_acrossedge,MP0_start,True,0.0568,2.265,2,1.286,bonded
+Au211_edge_terrace_bridge_para,builder_start,True,-0.1659,2.36,1,1.226,bonded
+Au211_edge_terrace_bridge_para,MP0_start,True,-0.4736,2.068,3,1.363,bonded
+Au211_edge_terrace_bridge_perp,builder_start,True,-0.0412,3.152,0,1.208,physisorbed
+Au211_edge_terrace_bridge_perp,MP0_start,True,-0.5204,2.073,2,1.307,bonded

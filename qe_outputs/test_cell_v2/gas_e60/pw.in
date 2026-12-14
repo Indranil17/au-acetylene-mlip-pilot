@@ -1,0 +1,36 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'gas_e60'
+  outdir = './tmp'
+  pseudo_dir = '../pseudo'
+  tprnfor = .true.
+  disk_io = 'nowf'
+  verbosity = 'low'
+/
+&SYSTEM
+  ibrav = 0
+  nat = 4
+  ntyp = 2
+  ecutwfc = 60
+  ecutrho = 480
+  nspin = 1
+  occupations = 'fixed'
+/
+&ELECTRONS
+  conv_thr = 1.0d-8
+  mixing_beta = 0.3
+  electron_maxstep = 250
+/
+ATOMIC_SPECIES
+  C 12.011 C.pbe-n-kjpaw_psl.1.0.0.UPF
+  H 1.008 H.pbe-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+     15.0000000000     0.0000000000     0.0000000000
+      0.0000000000    15.0000000000     0.0000000000
+      0.0000000000     0.0000000000    15.0000000000
+ATOMIC_POSITIONS angstrom
+  C      7.5000000000     7.5000000000     8.1095167800
+  C      7.5000000000     7.5000000000     6.8904832200
+  H      7.5000000000     7.5000000000     5.8123841000
+  H      7.5000000000     7.5000000000     9.1876159000
+K_POINTS gamma

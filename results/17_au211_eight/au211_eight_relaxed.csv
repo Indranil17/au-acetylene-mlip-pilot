@@ -1,0 +1,9 @@
+calc,batch,E_ads_PBE_single_point_eV,E_ads_PBE_relaxed_eV,gain_eV,R3,E_ads_MH1_own_eV,R1_error_eV,R1_reading,err_mp0_medium,err_mpa0_medium,err_mh1_omat_pbe,err_mh1_oc20,E_ads_PBE_D3_not_relaxed_eV
+s211_1,13_batchJ,-0.5523,-0.57,-0.0177,the same minimum,-0.5201,0.0499,agrees,-1.2387,-1.2822,0.0594,0.2813,-0.9064
+s211_2,13_batchJ,-0.4481,-0.4578,-0.0097,the same minimum,-0.4742,-0.0164,agrees,-1.269,-1.3531,-0.0162,0.2364,-0.8152
+s211_3,15_batchK,-0.1452,-0.1549,-0.0098,the same minimum,-0.1042,0.0507,agrees,-0.3647,-0.921,0.0523,0.2074,-0.462
+s211_4,15_batchK,-0.1801,-0.1891,-0.009,the same minimum,-0.152,0.0371,agrees,-0.3743,-1.0393,0.0383,0.1901,-0.5096
+s211_5,13_batchJ,-0.1911,-0.2001,-0.0091,the same minimum,-0.1659,0.0342,agrees,-0.3617,-0.9794,0.0344,0.1941,-0.5247
+s211_6,13_batchJ,0.03,0.006,-0.024,the same minimum,0.0568,0.0508,agrees,-1.0412,-1.1372,0.0759,0.2955,-0.3881
+s211_7,15_batchK,-0.0242,-0.0287,-0.0045,the same minimum,-0.0245,0.0042,agrees,0.0008,-0.3613,0.0009,0.0514,-0.2235
+s211_8,15_batchK,-0.0234,-0.0518,-0.0285,different structure,-0.0338,0.018,agrees,-0.0356,-0.4766,0.018,0.101,-0.2874

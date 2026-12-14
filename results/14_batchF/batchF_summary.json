@@ -1,0 +1,32 @@
+{
+ "gate_D3_QE_vs_local": true,
+ "PBE_barrier_eV": 0.2573,
+ "PBE_D3_barrier_eV": 0.0,
+ "PBE_reading": "barrier",
+ "models": {
+  "mh1_omat_pbe": {
+   "barrier_eV": 0.1979,
+   "barrier_reading": "agrees on the barrier",
+   "max_abs_profile_error_eV": 0.0864,
+   "profile_reading": "profile agrees"
+  },
+  "mp0_medium": {
+   "barrier_eV": 0.0447,
+   "barrier_reading": "misses the barrier",
+   "max_abs_profile_error_eV": 1.1743,
+   "profile_reading": "overbinds along the path"
+  },
+  "mpa0_medium": {
+   "barrier_eV": 0.0,
+   "barrier_reading": "misses the barrier",
+   "max_abs_profile_error_eV": 0.9188,
+   "profile_reading": "overbinds along the path"
+  },
+  "mh1_oc20": {
+   "barrier_eV": 0.4026,
+   "barrier_reading": "differs",
+   "max_abs_profile_error_eV": 0.3062,
+   "profile_reading": "underbinds along the path"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "rules": {
+  "A": "agrees |err|<=0.10; overbinds err<=-0.25; underbinds err>=+0.25",
+  "B": "keeps a bonded minimum: converged, C-Au<2.8 and E_ads >= 0.05 eV below the model's physisorbed minimum; falls: C-Au>=3.0"
+ },
+ "A": {
+  "mp0_medium|bridge_b5": "overbinds",
+  "mp0_medium|hcp_b6": "overbinds",
+  "mp0_medium|bridge_b7": "overbinds",
+  "mpa0_medium|bridge_b5": "overbinds",
+  "mpa0_medium|hcp_b6": "overbinds",
+  "mpa0_medium|bridge_b7": "overbinds",
+  "mh1_omat_pbe|bridge_b5": "intermediate",
+  "mh1_omat_pbe|hcp_b6": "agrees",
+  "mh1_omat_pbe|bridge_b7": "intermediate",
+  "mh1_oc20|bridge_b5": "underbinds",
+  "mh1_oc20|hcp_b6": "underbinds",
+  "mh1_oc20|bridge_b7": "underbinds"
+ },
+ "B": {
+  "mp0_medium|bridge_b5": "keeps a bonded minimum",
+  "mp0_medium|hcp_b6": "keeps a bonded minimum",
+  "mpa0_medium|bridge_b5": "keeps a bonded minimum",
+  "mpa0_medium|hcp_b6": "keeps a bonded minimum",
+  "mh1_omat_pbe|bridge_b5": "keeps a bonded minimum",
+  "mh1_omat_pbe|hcp_b6": "keeps a bonded minimum",
+  "mh1_oc20|bridge_b5": "intermediate",
+  "mh1_oc20|hcp_b6": "intermediate"
+ }
+}

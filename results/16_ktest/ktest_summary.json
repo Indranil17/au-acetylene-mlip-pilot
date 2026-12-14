@@ -1,0 +1,61 @@
+{
+ "K1": {
+  "c211_clean": {
+   "control_minus_last_relaxation_meV": 0.0041,
+   "passed": true
+  },
+  "s211_2": {
+   "control_minus_last_relaxation_meV": 0.0038,
+   "passed": true
+  },
+  "s211_6": {
+   "control_minus_last_relaxation_meV": 0.0039,
+   "passed": true
+  }
+ },
+ "K2": {
+  "s211_2": {
+   "10x8_minus_7x6": -0.0214,
+   "13x11_minus_7x6": -0.0203,
+   "13x11_minus_10x8": 0.0012
+  },
+  "s211_6": {
+   "10x8_minus_7x6": -0.0123,
+   "13x11_minus_7x6": -0.0066,
+   "13x11_minus_10x8": 0.0057
+  },
+  "verdict": "not converged within 13x11"
+ },
+ "K3": {
+  "total_energy_differences_meV": {
+   "c211_clean": {
+    "10x8_minus_7x6": 18.57,
+    "13x11_minus_10x8": -1.88
+   },
+   "s211_2": {
+    "10x8_minus_7x6": -2.856,
+    "13x11_minus_10x8": -0.724
+   },
+   "s211_6": {
+    "10x8_minus_7x6": 6.281,
+    "13x11_minus_10x8": 3.816
+   }
+  },
+  "R1": {
+   "s211_2": {
+    "R1_error_7x6": -0.0164,
+    "reading_7x6": "agrees",
+    "R1_error_13x11": 0.0039,
+    "reading_13x11": "agrees",
+    "word_changes": false
+   },
+   "s211_6": {
+    "R1_error_7x6": 0.0508,
+    "reading_7x6": "agrees",
+    "R1_error_13x11": 0.0574,
+    "reading_13x11": "agrees",
+    "word_changes": false
+   }
+  }
+ }
+}

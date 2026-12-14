@@ -1,0 +1,4 @@
+site,status,bfgs_steps,E_ads_PBE_relaxed_eV,n_au_contact,min_C_Au_A,CC_A,E_ads_mp0_medium_own_min_eV,E_ads_mp0_medium_at_PBE_geom_eV,force_rmse_mp0_medium_at_PBE_geom_meV_per_A,E_ads_mh1_omat_pbe_own_min_eV,E_ads_mh1_omat_pbe_at_PBE_geom_eV,force_rmse_mh1_omat_pbe_at_PBE_geom_meV_per_A,E_ads_mh1_oc20_own_min_eV,E_ads_mh1_oc20_at_PBE_geom_eV,force_rmse_mh1_oc20_at_PBE_geom_meV_per_A,E_ads_mpa0_medium_own_min_eV,E_ads_mpa0_medium_at_PBE_geom_eV,force_rmse_mpa0_medium_at_PBE_geom_meV_per_A
+top,converged,28,-0.0387,0,3.5077,1.2081,-0.5373,-0.0315,91.4118,-0.0186,-0.0121,31.3480,0.0016,0.0416,59.8891,-0.9161,-0.5166,76.9072
+bridge,converged,31,-0.0281,0,3.8630,1.2074,-1.3746,-0.0206,97.6295,-0.0148,-0.0068,31.9337,0.0010,0.0284,59.1445,-1.4765,-0.4280,57.2401
+hcp,converged,32,-0.0292,0,3.9340,1.2074,-1.4276,-0.0194,96.2680,-0.0126,-0.0020,32.2855,0.0012,0.0342,59.1368,-1.4757,-0.4400,57.1695

@@ -1,0 +1,5 @@
+job,calc_dir,kind,natoms,source,sp_job,sp_dir
+b23,s211_1_r,relax,40,"start = the Batch G single point s211_1 (b17/s211_1); PBE, no D3",b17,s211_1
+b24,s211_2_r,relax,40,"start = the Batch G single point s211_2 (b17/s211_2); PBE, no D3",b17,s211_2
+b25,s211_5_r,relax,40,"start = the Batch G single point s211_5 (b18/s211_5); PBE, no D3",b18,s211_5
+b26,s211_6_r,relax,40,"start = the Batch G single point s211_6 (b18/s211_6); PBE, no D3",b18,s211_6

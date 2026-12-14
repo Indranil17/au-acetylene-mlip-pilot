@@ -1,0 +1,46 @@
+&CONTROL
+  calculation = 'relax'
+  prefix = 'd3_gas'
+  outdir = './tmp'
+  pseudo_dir = '../pseudo'
+  tprnfor = .true.
+  disk_io = 'nowf'
+  verbosity = 'low'
+  nstep = 45
+  forc_conv_thr = 1.0d-3
+  etot_conv_thr = 1.0d-4
+  max_seconds = 41000
+/
+&SYSTEM
+  ibrav = 0
+  nat = 4
+  ntyp = 2
+  ecutwfc = 50
+  ecutrho = 400
+  nspin = 1
+  occupations = 'fixed'
+  vdw_corr = 'grimme-d3'
+  dftd3_version = 4
+  dftd3_threebody = .false.
+/
+&ELECTRONS
+  conv_thr = 1.0d-8
+  mixing_beta = 0.3
+  electron_maxstep = 250
+/
+&IONS
+  ion_dynamics = 'bfgs'
+/
+ATOMIC_SPECIES
+  C 12.011 C.pbe-n-kjpaw_psl.1.0.0.UPF
+  H 1.008 H.pbe-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+     14.9999999969     0.0000000000     0.0000000000
+      0.0000000000    14.9999999969     0.0000000000
+      0.0000000000     0.0000000000    14.9999999969
+ATOMIC_POSITIONS angstrom
+  C      6.8965944265     7.5000000000     7.5000000000   1 1 1
+  C      8.1034055735     7.5000000000     7.5000000000   1 1 1
+  H      9.1739841073     7.5000000000     7.5000000000   1 1 1
+  H      5.8260158927     7.5000000000     7.5000000000   1 1 1
+K_POINTS gamma

@@ -1,0 +1,9 @@
+calc,structure,E_ads_PBE_eV,dD3_eV,E_ads_PBE_D3_eV,E_ads_MH1_own_eV,MH1_minus_PBE_eV,reading,D3_QE_minus_local_meV,closest_C_Au_A,MH1_type
+s211_1,Au211_terrace_top_perp MP0_start,-0.5523,-0.3894,-0.9416,-0.5201,0.0322,agrees,0.014,2.074,bonded
+s211_2,Au211_terrace_top_para MP0_start,-0.4481,-0.3745,-0.8226,-0.4742,-0.0261,agrees,0.014,2.066,bonded
+s211_3,Au211_edge_top_alongedge builder_start,-0.1452,-0.3484,-0.4935,-0.1042,0.041,agrees,0.014,2.399,bonded
+s211_4,Au211_edge_top_acrossedge builder_start,-0.1801,-0.3579,-0.5381,-0.152,0.0281,agrees,0.015,2.369,bonded
+s211_5,Au211_edge_terrace_bridge_para builder_start,-0.1911,-0.3597,-0.5508,-0.1659,0.0252,agrees,0.014,2.36,bonded
+s211_6,Au211_edge_bridge_acrossedge MP0_start,0.03,-0.4033,-0.3733,0.0568,0.0268,agrees,0.014,2.265,bonded
+s211_7,Au211_terrace_top_para builder_start,-0.0242,-0.2136,-0.2378,-0.0245,-0.0003,agrees,0.015,4.133,physisorbed
+s211_8,Au211_edge_bridge_alongedge builder_start,-0.0234,-0.3238,-0.3471,-0.0338,-0.0104,agrees,0.016,2.915,intermediate

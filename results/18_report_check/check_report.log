@@ -1,0 +1,214 @@
+<conda-env>\Lib\site-packages\e3nn\o3\_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+<conda-env>\Lib\site-packages\mace\calculators\mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+<conda-env>\Lib\site-packages\mace\calculators\mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+<conda-env>\Lib\site-packages\mace\calculators\mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+<conda-env>\Lib\site-packages\mace\calculators\mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+== 0. constants, hand calculation
+PASS  Ry 13.605693123 eV and bohr 0.529177211 A from scipy equal the CODATA 2018 values
+PASS  the QE force limit 1e-3 Ry/bohr is 25.711 meV/A (the text says 25.7)
+PASS  hand calculation of E_ads(s211_2, PBE relaxed) = -0.45778 eV agrees with the by-eye value -0.45778
+== 1. Au(211), eight structures
+PASS  clean Au(211) r26b22: JOB DONE, bfgs converged, no error block
+PASS  clean Au(211): largest free-atom force component 25.06 meV/A <= 25.71
+PASS  gas C2H2 (Batch A): JOB DONE, no error block
+PASS  s211_1: relaxation JOB DONE, bfgs converged, no error block, 17 energies
+PASS  s211_1: 18 fixed Au, largest movement of a fixed atom 0.0e+00 A
+PASS  s211_1: largest free-atom force component 25.56 meV/A <= 25.71
+PASS  s211_1: species order of output equals input, last four atoms are C C H H
+PASS  s211_1: first relaxation energy equals the PBE part of its single point to +0.0000 meV
+PASS  s211_1: relaxation starts from the single-point geometry (largest difference 0.0e+00 A)
+PASS  s211_2: relaxation JOB DONE, bfgs converged, no error block, 13 energies
+PASS  s211_2: 18 fixed Au, largest movement of a fixed atom 0.0e+00 A
+PASS  s211_2: largest free-atom force component 22.58 meV/A <= 25.71
+PASS  s211_2: species order of output equals input, last four atoms are C C H H
+PASS  s211_2: first relaxation energy equals the PBE part of its single point to +0.0000 meV
+PASS  s211_2: relaxation starts from the single-point geometry (largest difference 0.0e+00 A)
+PASS  s211_3: relaxation JOB DONE, bfgs converged, no error block, 20 energies
+PASS  s211_3: 18 fixed Au, largest movement of a fixed atom 0.0e+00 A
+PASS  s211_3: largest free-atom force component 22.33 meV/A <= 25.71
+PASS  s211_3: species order of output equals input, last four atoms are C C H H
+PASS  s211_3: first relaxation energy equals the PBE part of its single point to +0.0000 meV
+PASS  s211_3: relaxation starts from the single-point geometry (largest difference 0.0e+00 A)
+PASS  s211_4: relaxation JOB DONE, bfgs converged, no error block, 17 energies
+PASS  s211_4: 18 fixed Au, largest movement of a fixed atom 0.0e+00 A
+PASS  s211_4: largest free-atom force component 23.46 meV/A <= 25.71
+PASS  s211_4: species order of output equals input, last four atoms are C C H H
+PASS  s211_4: first relaxation energy equals the PBE part of its single point to +0.0000 meV
+PASS  s211_4: relaxation starts from the single-point geometry (largest difference 0.0e+00 A)
+PASS  s211_5: relaxation JOB DONE, bfgs converged, no error block, 18 energies
+PASS  s211_5: 18 fixed Au, largest movement of a fixed atom 0.0e+00 A
+PASS  s211_5: largest free-atom force component 21.35 meV/A <= 25.71
+PASS  s211_5: species order of output equals input, last four atoms are C C H H
+PASS  s211_5: first relaxation energy equals the PBE part of its single point to +0.0000 meV
+PASS  s211_5: relaxation starts from the single-point geometry (largest difference 0.0e+00 A)
+PASS  s211_6: relaxation JOB DONE, bfgs converged, no error block, 15 energies
+PASS  s211_6: 18 fixed Au, largest movement of a fixed atom 0.0e+00 A
+PASS  s211_6: largest free-atom force component 21.42 meV/A <= 25.71
+PASS  s211_6: species order of output equals input, last four atoms are C C H H
+PASS  s211_6: first relaxation energy equals the PBE part of its single point to +0.0000 meV
+PASS  s211_6: relaxation starts from the single-point geometry (largest difference 0.0e+00 A)
+PASS  s211_7: relaxation JOB DONE, bfgs converged, no error block, 9 energies
+PASS  s211_7: 18 fixed Au, largest movement of a fixed atom 0.0e+00 A
+PASS  s211_7: largest free-atom force component 23.55 meV/A <= 25.71
+PASS  s211_7: species order of output equals input, last four atoms are C C H H
+PASS  s211_7: first relaxation energy equals the PBE part of its single point to +0.0000 meV
+PASS  s211_7: relaxation starts from the single-point geometry (largest difference 0.0e+00 A)
+PASS  s211_8: relaxation JOB DONE, bfgs converged, no error block, 32 energies
+PASS  s211_8: 18 fixed Au, largest movement of a fixed atom 0.0e+00 A
+PASS  s211_8: largest free-atom force component 22.01 meV/A <= 25.71
+PASS  s211_8: species order of output equals input, last four atoms are C C H H
+PASS  s211_8: first relaxation energy equals the PBE part of its single point to +0.0000 meV
+PASS  s211_8: relaxation starts from the single-point geometry (largest difference 0.0e+00 A)
+PASS  s211_1: E_ads(PBE, relaxed) -0.5700 equals the table -0.5700 eV
+PASS  s211_1: E_ads(PBE, single point) -0.5523 equals the table -0.5523 eV
+PASS  s211_1: gain -0.0177 equals the table -0.0177 eV
+PASS  s211_1: closest C-Au 2.074 to 2.072 A and adsorbate rms 0.068 A equal the table
+PASS  s211_1: type after bonded, structure retention reading 'the same minimum' recomputed
+PASS  s211_2: E_ads(PBE, relaxed) -0.4578 equals the table -0.4578 eV
+PASS  s211_2: E_ads(PBE, single point) -0.4481 equals the table -0.4481 eV
+PASS  s211_2: gain -0.0097 equals the table -0.0097 eV
+PASS  s211_2: closest C-Au 2.066 to 2.071 A and adsorbate rms 0.041 A equal the table
+PASS  s211_2: type after bonded, structure retention reading 'the same minimum' recomputed
+PASS  s211_3: E_ads(PBE, relaxed) -0.1549 equals the table -0.1549 eV
+PASS  s211_3: E_ads(PBE, single point) -0.1452 equals the table -0.1452 eV
+PASS  s211_3: gain -0.0098 equals the table -0.0098 eV
+PASS  s211_3: closest C-Au 2.399 to 2.425 A and adsorbate rms 0.058 A equal the table
+PASS  s211_3: type after bonded, structure retention reading 'the same minimum' recomputed
+PASS  s211_4: E_ads(PBE, relaxed) -0.1891 equals the table -0.1891 eV
+PASS  s211_4: E_ads(PBE, single point) -0.1801 equals the table -0.1801 eV
+PASS  s211_4: gain -0.0090 equals the table -0.0090 eV
+PASS  s211_4: closest C-Au 2.369 to 2.367 A and adsorbate rms 0.039 A equal the table
+PASS  s211_4: type after bonded, structure retention reading 'the same minimum' recomputed
+PASS  s211_5: E_ads(PBE, relaxed) -0.2001 equals the table -0.2001 eV
+PASS  s211_5: E_ads(PBE, single point) -0.1911 equals the table -0.1911 eV
+PASS  s211_5: gain -0.0091 equals the table -0.0091 eV
+PASS  s211_5: closest C-Au 2.360 to 2.384 A and adsorbate rms 0.034 A equal the table
+PASS  s211_5: type after bonded, structure retention reading 'the same minimum' recomputed
+PASS  s211_6: E_ads(PBE, relaxed) +0.0060 equals the table +0.0060 eV
+PASS  s211_6: E_ads(PBE, single point) +0.0300 equals the table +0.0300 eV
+PASS  s211_6: gain -0.0240 equals the table -0.0240 eV
+PASS  s211_6: closest C-Au 2.265 to 2.315 A and adsorbate rms 0.075 A equal the table
+PASS  s211_6: type after bonded, structure retention reading 'the same minimum' recomputed
+PASS  s211_7: E_ads(PBE, relaxed) -0.0287 equals the table -0.0287 eV
+PASS  s211_7: E_ads(PBE, single point) -0.0242 equals the table -0.0242 eV
+PASS  s211_7: gain -0.0045 equals the table -0.0045 eV
+PASS  s211_7: closest C-Au 4.133 to 4.087 A and adsorbate rms 0.017 A equal the table
+PASS  s211_7: type after physisorbed, structure retention reading 'the same minimum' recomputed
+PASS  s211_8: E_ads(PBE, relaxed) -0.0518 equals the table -0.0518 eV
+PASS  s211_8: E_ads(PBE, single point) -0.0234 equals the table -0.0234 eV
+PASS  s211_8: gain -0.0285 equals the table -0.0285 eV
+PASS  s211_8: closest C-Au 2.915 to 3.272 A and adsorbate rms 0.330 A equal the table
+PASS  s211_8: type after physisorbed, structure retention reading 'different structure' recomputed
+-- MH-1 omat_pbe at its own stored minima
+PASS  s211_1: MH-1 omat_pbe own-minimum E_ads -0.5201 (fresh evaluation) equals the table -0.5201 eV
+PASS  s211_1: the stored MH-1 structure is a minimum of MH-1 (largest free-atom force 18.6 meV/A)
+PASS  s211_1: the PBE single point and relaxation started from the stored MH-1 structure up to a rigid z shift of -6.000 A (largest remaining coordinate difference 1.8e-15 A)
+PASS  s211_2: MH-1 omat_pbe own-minimum E_ads -0.4742 (fresh evaluation) equals the table -0.4742 eV
+PASS  s211_2: the stored MH-1 structure is a minimum of MH-1 (largest free-atom force 15.8 meV/A)
+PASS  s211_2: the PBE single point and relaxation started from the stored MH-1 structure up to a rigid z shift of -6.000 A (largest remaining coordinate difference 1.8e-15 A)
+PASS  s211_3: MH-1 omat_pbe own-minimum E_ads -0.1042 (fresh evaluation) equals the table -0.1042 eV
+PASS  s211_3: the stored MH-1 structure is a minimum of MH-1 (largest free-atom force 13.7 meV/A)
+PASS  s211_3: the PBE single point and relaxation started from the stored MH-1 structure up to a rigid z shift of -6.000 A (largest remaining coordinate difference 1.8e-15 A)
+PASS  s211_4: MH-1 omat_pbe own-minimum E_ads -0.1520 (fresh evaluation) equals the table -0.1520 eV
+PASS  s211_4: the stored MH-1 structure is a minimum of MH-1 (largest free-atom force 13.6 meV/A)
+PASS  s211_4: the PBE single point and relaxation started from the stored MH-1 structure up to a rigid z shift of -6.000 A (largest remaining coordinate difference 1.8e-15 A)
+PASS  s211_5: MH-1 omat_pbe own-minimum E_ads -0.1659 (fresh evaluation) equals the table -0.1659 eV
+PASS  s211_5: the stored MH-1 structure is a minimum of MH-1 (largest free-atom force 11.4 meV/A)
+PASS  s211_5: the PBE single point and relaxation started from the stored MH-1 structure up to a rigid z shift of -6.000 A (largest remaining coordinate difference 1.8e-15 A)
+PASS  s211_6: MH-1 omat_pbe own-minimum E_ads +0.0568 (fresh evaluation) equals the table +0.0568 eV
+PASS  s211_6: the stored MH-1 structure is a minimum of MH-1 (largest free-atom force 14.8 meV/A)
+PASS  s211_6: the PBE single point and relaxation started from the stored MH-1 structure up to a rigid z shift of -6.000 A (largest remaining coordinate difference 1.8e-15 A)
+PASS  s211_7: MH-1 omat_pbe own-minimum E_ads -0.0245 (fresh evaluation) equals the table -0.0245 eV
+PASS  s211_7: the stored MH-1 structure is a minimum of MH-1 (largest free-atom force 11.4 meV/A)
+PASS  s211_7: the PBE single point and relaxation started from the stored MH-1 structure up to a rigid z shift of -6.000 A (largest remaining coordinate difference 1.8e-15 A)
+PASS  s211_8: MH-1 omat_pbe own-minimum E_ads -0.0338 (fresh evaluation) equals the table -0.0338 eV
+PASS  s211_8: the stored MH-1 structure is a minimum of MH-1 (largest free-atom force 16.5 meV/A)
+PASS  s211_8: the PBE single point and relaxation started from the stored MH-1 structure up to a rigid z shift of -6.000 A (largest remaining coordinate difference 1.8e-15 A)
+-- the four models at the PBE-relaxed geometries
+PASS  all 32 model E_ads at the PBE-relaxed geometries (4 models x 8 structures) equal the tables to 0.2 meV (0 differ)
+PASS  mp0_medium: slab + C2H2 energy invariant under atom reordering and a rigid shift (+0.00000 meV)
+PASS  mpa0_medium: slab + C2H2 energy invariant under atom reordering and a rigid shift (+0.00000 meV)
+PASS  mh1_omat_pbe: slab + C2H2 energy invariant under atom reordering and a rigid shift (-0.00000 meV)
+PASS  mh1_oc20: slab + C2H2 energy invariant under atom reordering and a rigid shift (-0.00000 meV)
+-- errors and derived metrics
+PASS  mp0_medium: mean -0.586, range -1.269 to +0.001 eV equal the combined table
+PASS  mp0_medium: 4 of 23 pairs ordered wrongly (margin 0.05 eV) equals the combined table
+PASS  mp0_medium: reading words {'agrees': 2, 'intermediate': 0, 'overbinds': 6, 'underbinds': 0} equal the combined table
+PASS  mpa0_medium: mean -0.944, range -1.353 to -0.361 eV equal the combined table
+PASS  mpa0_medium: 2 of 23 pairs ordered wrongly (margin 0.05 eV) equals the combined table
+PASS  mpa0_medium: reading words {'agrees': 0, 'intermediate': 0, 'overbinds': 8, 'underbinds': 0} equal the combined table
+PASS  mh1_omat_pbe: mean +0.033, range -0.016 to +0.076 eV equal the combined table
+PASS  mh1_omat_pbe: 0 of 23 pairs ordered wrongly (margin 0.05 eV) equals the combined table
+PASS  mh1_omat_pbe: reading words {'agrees': 8, 'intermediate': 0, 'overbinds': 0, 'underbinds': 0} equal the combined table
+PASS  mh1_oc20: mean +0.195, range +0.051 to +0.296 eV equal the combined table
+PASS  mh1_oc20: 2 of 23 pairs ordered wrongly (margin 0.05 eV) equals the combined table
+PASS  mh1_oc20: reading words {'agrees': 1, 'intermediate': 5, 'overbinds': 0, 'underbinds': 2} equal the combined table
+PASS  MH-1 omat_pbe own-minimum column: 0 of 23 pairs wrong, equals the combined table
+PASS  MH-1 own minimum minus PBE: -0.016 to +0.051 eV, all eight equal the combined table
+PASS  limit case: a constant offset leaves every pair difference unchanged (pair metric is offset-free)
+PASS  28 pairs of the eight structures, 23 with a PBE difference above 0.05 eV
+-- sensitivity to the reference slab and gas geometry
+INFO  mp0_medium: model-own relaxed clean slab and gas instead of the PBE-geometry ones shift all eight E_ads by +0.0562 eV (one common amount, spread 0.0e+00); offset-free quantities (pair errors, pair counts) cannot change; reading words unchanged: True
+INFO  mpa0_medium: model-own relaxed clean slab and gas instead of the PBE-geometry ones shift all eight E_ads by +0.0202 eV (one common amount, spread 0.0e+00); offset-free quantities (pair errors, pair counts) cannot change; reading words unchanged: True
+INFO  mh1_omat_pbe: model-own relaxed clean slab and gas instead of the PBE-geometry ones shift all eight E_ads by +0.0074 eV (one common amount, spread 0.0e+00); offset-free quantities (pair errors, pair counts) cannot change; reading words unchanged: True
+INFO  mh1_oc20: model-own relaxed clean slab and gas instead of the PBE-geometry ones shift all eight E_ads by +0.0930 eV (one common amount, spread 0.0e+00); offset-free quantities (pair errors, pair counts) cannot change; reading words unchanged: False
+PASS  MH-1 omat_pbe: all eight errors stay within 0.10 eV when the model's own relaxed references replace the PBE-geometry ones
+== 2. Au(111)
+PASS  clean Au(111) (Batch A): JOB DONE, bfgs converged
+PASS  Au(111) physisorbed top: JOB DONE, bfgs converged, 29 energies
+PASS  Au(111) physisorbed bridge: JOB DONE, bfgs converged, 32 energies
+PASS  Au(111) physisorbed hcp: JOB DONE, bfgs converged, 33 energies
+PASS  Au(111) bonded bridge: JOB DONE, bfgs converged, 17 energies
+PASS  Au(111) bonded bridge: largest free-atom force 25.54 meV/A
+PASS  Au(111) bonded hcp: JOB DONE, bfgs converged, 27 energies
+PASS  Au(111) bonded hcp: largest free-atom force 24.65 meV/A
+PASS  Au(111) physisorbed top: E_ads -0.0387 eV, C-Au 3.508 A equal the table
+PASS  Au(111) physisorbed bridge: E_ads -0.0281 eV, C-Au 3.863 A equal the table
+PASS  Au(111) physisorbed hcp: E_ads -0.0292 eV, C-Au 3.934 A equal the table
+PASS  Au(111) bonded bridge -0.1977 and hcp -0.1871 eV equal the Batch C table
+PASS  Au(111) bonded: C-Au 2.091 and 2.095 A, C-C 1.311 and 1.347 A
+PASS  mp0_medium: E_ads at the PBE bonded geometries -1.356 (bridge) and -1.383 eV (hcp) equal Batch 8 table
+PASS  mpa0_medium: E_ads at the PBE bonded geometries -1.428 (bridge) and -1.463 eV (hcp) equal Batch 8 table
+PASS  mh1_omat_pbe: E_ads at the PBE bonded geometries -0.090 (bridge) and -0.157 eV (hcp) equal Batch 8 table
+PASS  mh1_oc20: E_ads at the PBE bonded geometries +0.165 (bridge) and +0.162 eV (hcp) equal Batch 8 table
+-- Au(111) path
+PASS  path image 1: JOB DONE, one converged SCF
+PASS  path image 2: JOB DONE, one converged SCF
+PASS  path image 3: JOB DONE, one converged SCF
+PASS  path image 4: JOB DONE, one converged SCF
+PASS  path image 5: JOB DONE, one converged SCF
+PASS  path image 6: JOB DONE, one converged SCF
+PASS  path image 7: JOB DONE, one converged SCF
+PASS  path profile: PBE energy and C-Au of the 9 images and 36 model energies equal the Batch F table (0 differ)
+PASS  barrier along the path: PBE 0.257, MH-1 omat_pbe 0.198, MP-0 0.045, MPA-0 0.000, MH-1 oc20 0.403 eV and the largest profile errors equal the Batch F summary
+PASS  PBE maximum along the path is at image 6
+-- Au(111) PBE+D3 relaxed (Batch E)
+PASS  PBE+D3 bonded_bridge: JOB DONE, bfgs converged, 22 energies
+PASS  PBE+D3 bonded_hcp: JOB DONE, bfgs converged, 23 energies
+PASS  PBE+D3 phys_top: JOB DONE, bfgs converged, 31 energies
+PASS  PBE+D3 relaxed E_ads: bonded bridge -0.676, bonded hcp -0.662, physisorbed top -0.363 eV (C-Au 2.885 A) equal the Batch E table
+== 3. k-point test
+PASS  k test c211_clean k7x6: JOB DONE, one SCF, pw.in mesh (7, 6, 1)
+PASS  k test c211_clean k10x8: JOB DONE, one SCF, pw.in mesh (10, 8, 1)
+PASS  k test c211_clean k13x11: JOB DONE, one SCF, pw.in mesh (13, 11, 1)
+PASS  k test s211_2 k7x6: JOB DONE, one SCF, pw.in mesh (7, 6, 1)
+PASS  k test s211_2 k10x8: JOB DONE, one SCF, pw.in mesh (10, 8, 1)
+PASS  k test s211_2 k13x11: JOB DONE, one SCF, pw.in mesh (13, 11, 1)
+PASS  k test s211_6 k7x6: JOB DONE, one SCF, pw.in mesh (7, 6, 1)
+PASS  k test s211_6 k10x8: JOB DONE, one SCF, pw.in mesh (10, 8, 1)
+PASS  k test s211_6 k13x11: JOB DONE, one SCF, pw.in mesh (13, 11, 1)
+PASS  k test control c211_clean: 7x6x1 SCF reproduces the relaxation's last energy to +0.0041 meV
+PASS  k test control s211_2: 7x6x1 SCF reproduces the relaxation's last energy to +0.0038 meV
+PASS  k test control s211_6: 7x6x1 SCF reproduces the relaxation's last energy to +0.0039 meV
+PASS  k test E_ads (7x6, 10x8, 13x11): s211_2 -0.4578, -0.4792, -0.4781; s211_6 +0.0060, -0.0063, -0.0006 eV equal the table
+PASS  pre-set rule (|13x11 - 7x6| <= 10 meV and |13x11 - 10x8| <= 5 meV for both): NOT met, reading 'not converged within 13x11' recomputed (largest 13x11 - 10x8 5.7 meV)
+PASS  MH-1 own-minimum errors against the 13x11 values +0.004 and +0.057 eV: reading 'agrees' unchanged
+
+88 raw QE files parsed with regular expressions
+186 checks passed, 0 failed

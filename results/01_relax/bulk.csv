@@ -1,0 +1,5 @@
+model,a_A,E_per_atom_eV
+mp0_medium,4.1762,-3.246273
+mh1_omat_pbe,4.1567,-3.223550
+mh1_oc20,4.2005,-2.648204
+mpa0_medium,4.1665,-3.275816

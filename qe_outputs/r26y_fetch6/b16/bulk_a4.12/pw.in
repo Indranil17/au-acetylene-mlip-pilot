@@ -1,0 +1,28 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'bulk_a4.12'
+  outdir = './tmp'
+  pseudo_dir = '../pseudo'
+  tstress = .true.
+  disk_io = 'nowf'
+/
+&SYSTEM
+  ibrav = 2
+  celldm(1) = 7.78567163
+  nat = 1
+  ntyp = 1
+  ecutwfc = 50
+  ecutrho = 400
+  occupations = 'smearing'
+  smearing = 'mv'
+  degauss = 0.01
+/
+&ELECTRONS
+  conv_thr = 1.0d-10
+/
+ATOMIC_SPECIES
+  Au 196.96657 Au.pbe-n-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS crystal
+  Au 0.0 0.0 0.0
+K_POINTS automatic
+  14 14 14 0 0 0

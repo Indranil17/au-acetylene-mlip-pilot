@@ -1,0 +1,29 @@
+label,kind,surface,site,orient,natoms,n_fixed,note
+C2H2_gas,gas,gas,-,-,4,0,
+Au111_clean,clean,Au111,-,-,36,18,
+Au111_top_para,ads,Au111,top,para,40,18,"start height 2.6 A, min Au-C 2.67 A, normal [0.0, 0.0, 1.0]"
+Au111_top_perp,ads,Au111,top,perp,40,18,"start height 2.6 A, min Au-C 2.67 A, normal [0.0, 0.0, 1.0]"
+Au111_bridge_para,ads,Au111,bridge,para,40,18,"start height 2.6 A, min Au-C 2.74 A, normal [0.0, 0.0, 1.0]"
+Au111_bridge_perp,ads,Au111,bridge,perp,40,18,"start height 2.6 A, min Au-C 3.05 A, normal [0.0, 0.0, 1.0]"
+Au111_fcc_para,ads,Au111,fcc,para,40,18,"start height 2.6 A, min Au-C 2.67 A, normal [0.0, 0.0, 1.0]"
+Au111_fcc_perp,ads,Au111,fcc,perp,40,18,"start height 2.6 A, min Au-C 2.67 A, normal [0.0, 0.0, 1.0]"
+Au111_hcp_para,ads,Au111,hcp,para,40,18,"start height 2.6 A, min Au-C 2.87 A, normal [0.0, 0.0, 1.0]"
+Au111_hcp_perp,ads,Au111,hcp,perp,40,18,"start height 2.6 A, min Au-C 2.82 A, normal [0.0, 0.0, 1.0]"
+Au211_clean,clean,Au211,-,-,36,18,
+Au211_edge_top_alongedge,ads,Au211,edge_top,alongedge,40,18,"start height 2.6 A, min Au-C 2.67 A, normal [0.27, -0.0, 0.96]"
+Au211_edge_top_acrossedge,ads,Au211,edge_top,acrossedge,40,18,"start height 2.6 A, min Au-C 2.67 A, normal [0.27, -0.0, 0.96]"
+Au211_terrace_top_para,ads,Au211,terrace_top,para,40,18,"start height 2.6 A, min Au-C 2.67 A, normal [-0.33, -0.0, 0.94]"
+Au211_terrace_top_perp,ads,Au211,terrace_top,perp,40,18,"start height 2.6 A, min Au-C 2.67 A, normal [-0.33, -0.0, 0.94]"
+Au211_edge_bridge_alongedge,ads,Au211,edge_bridge,alongedge,40,18,"start height 2.6 A, min Au-C 2.74 A, normal [0.27, 0.0, 0.96]"
+Au211_edge_bridge_acrossedge,ads,Au211,edge_bridge,acrossedge,40,18,"start height 2.6 A, min Au-C 3.05 A, normal [0.27, 0.0, 0.96]"
+Au211_edge_terrace_bridge_para,ads,Au211,edge_terrace_bridge,para,40,18,"start height 2.6 A, min Au-C 2.36 A, normal [-0.03, -0.0, 1.0]"
+Au211_edge_terrace_bridge_perp,ads,Au211,edge_terrace_bridge,perp,40,18,"start height 2.6 A, min Au-C 2.70 A, normal [-0.03, -0.0, 1.0]"
+Au38_clean,clean,Au38,-,-,38,0,
+Au38_vertex_top_para,ads,Au38,vertex_top,para,42,0,"start height 2.6 A, min Au-C 2.67 A, normal [-0.89, -0.45, 0.0]"
+Au38_vertex_top_perp,ads,Au38,vertex_top,perp,42,0,"start height 2.6 A, min Au-C 2.67 A, normal [-0.89, -0.45, 0.0]"
+Au38_f111_top_para,ads,Au38,f111_top,para,42,0,"start height 2.6 A, min Au-C 2.67 A, normal [-0.58, -0.58, -0.58]"
+Au38_f111_top_perp,ads,Au38,f111_top,perp,42,0,"start height 2.6 A, min Au-C 2.67 A, normal [-0.58, -0.58, -0.58]"
+Au38_edge_bridge_para,ads,Au38,edge_bridge,para,42,0,"start height 2.6 A, min Au-C 2.74 A, normal [-0.94, -0.24, 0.24]"
+Au38_edge_bridge_perp,ads,Au38,edge_bridge,perp,42,0,"start height 2.6 A, min Au-C 3.05 A, normal [-0.94, -0.24, 0.24]"
+Au38_f100_hollow_side,ads,Au38,f100_hollow,side,42,0,"start height 2.6 A, min Au-C 3.11 A, normal [-1.0, -0.0, 0.0]"
+Au38_f100_hollow_diag,ads,Au38,f100_hollow,diag,42,0,"start height 2.6 A, min Au-C 2.99 A, normal [-1.0, -0.0, 0.0]"
